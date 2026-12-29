@@ -1,0 +1,550 @@
+.admin {
+  font-size: 14px;
+  max-width: 1140px;
+  padding-top: 40px;
+}
+.admin-title,
+.admin-title p,
+.admin-tools,
+.metrics button span,
+.job-progress,
+.panel-tabs,
+.filters-bar,
+.change-title,
+.change-bottom,
+.change-bottom div,
+.change-bottom a,
+.source-buttons,
+.source-name a,
+.game-row,
+.link-button,
+.jobs summary,
+.job-info,
+.form-line,
+.access {
+  display: flex;
+  align-items: center;
+}
+.admin-title,
+.change-bottom,
+.job-info {
+  justify-content: space-between;
+  gap: 15px;
+}
+.admin-title h1 {
+  font-size: 37px;
+  letter-spacing: -0.04em;
+}
+.admin-title p,
+.admin small,
+.am-form p {
+  color: var(--sub);
+  font-size: 13px;
+}
+.admin-title p {
+  margin-top: 9px;
+  gap: 7px;
+}
+.admin-title i {
+  height: 3px;
+  width: 3px;
+  border-radius: 10px;
+  background: var(--sub);
+}
+.admin-tools,
+.change-bottom div {
+  gap: 9px;
+}
+.admin .secondary,
+.admin .primary {
+  padding: 0 18px;
+  height: 40px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 540;
+  min-width: auto;
+}
+.admin .secondary {
+  color: var(--fg);
+  background: var(--wash);
+  border: 1px solid var(--line);
+}
+.admin .secondary:hover {
+  color: var(--blue);
+  background: var(--tint);
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 30px 0;
+}
+.metrics button {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: baseline;
+  text-align: left;
+  gap: 6px 12px;
+  padding: 21px 24px 18px;
+  background: var(--wash);
+  border-radius: 20px;
+}
+.metrics button:hover {
+  background: var(--tint);
+}
+.metrics button span {
+  color: var(--fg);
+  width: 100%;
+  gap: 9px;
+  font-weight: 550;
+}
+.metrics button svg {
+  color: var(--blue);
+}
+.metrics button strong {
+  font-size: 33px;
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+.job-progress {
+  padding: 12px 16px;
+  background: var(--tint);
+  color: var(--blue);
+  border-radius: 12px;
+  margin-top: 22px;
+  font-size: 13px;
+  gap: 14px;
+}
+.job-progress progress {
+  flex: 1;
+  min-width: 55px;
+  accent-color: var(--blue);
+  height: 7px;
+}
+.am-error {
+  background: #fff1df;
+  color: #905605;
+  border-radius: 11px;
+  padding: 10px 15px;
+  margin: 15px 0 0;
+}
+.panel-tabs {
+  gap: 30px;
+  border-bottom: 1px solid var(--line);
+  margin-top: 30px;
+}
+.panel-tabs button {
+  padding: 8px 0 14px;
+  color: var(--sub);
+  font-size: 16px;
+  position: relative;
+  font-weight: 560;
+  white-space: nowrap;
+}
+.panel-tabs button[aria-pressed='true'] {
+  color: var(--ink);
+}
+.panel-tabs button[aria-pressed='true']:after {
+  content: '';
+  position: absolute;
+  background: var(--cta);
+  border-radius: 6px;
+  height: 3px;
+  bottom: -1px;
+  width: 100%;
+}
+.panel-tabs em {
+  font-style: normal;
+  color: var(--blue);
+  background: var(--tint);
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+.filters-bar {
+  gap: 8px;
+  margin: 22px 0 20px;
+}
+.filters-bar > button {
+  padding: 6px 16px;
+  font-size: 13px;
+  border-radius: 30px;
+  background: var(--wash);
+  color: var(--fg);
+}
+.filters-bar > button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--canvas);
+}
+.filters-bar .input {
+  height: 39px;
+}
+.filters-bar > small {
+  margin-left: auto;
+}
+.change-card {
+  border: 1px solid var(--line);
+  padding: 23px 26px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+  background: var(--panel);
+}
+.change-title {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.change-title span {
+  color: var(--blue);
+  background: var(--tint);
+  border-radius: 7px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.change-title span.test-version {
+  background: #fff3d6;
+  color: #8d5f02;
+}
+.change-title small {
+  margin-left: 6px;
+}
+.change-card h3 {
+  margin: 15px 0 6px;
+  font-size: 20px;
+}
+.diff {
+  color: var(--sub);
+  overflow-wrap: anywhere;
+}
+.diff b {
+  font-weight: 575;
+  color: var(--ink);
+}
+.change-description {
+  margin: 11px 0 17px;
+  color: var(--fg);
+  line-height: 1.72;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 170px;
+  overflow: auto;
+  font-size: 13px;
+}
+.admin .change-bottom {
+  margin-top: 14px;
+}
+.change-bottom a,
+.admin .link-button {
+  color: var(--blue);
+  gap: 4px;
+  font-size: 13px;
+}
+.admin .change-bottom button,
+.admin .game-row button {
+  height: 34px;
+  padding: 0 15px;
+  font-size: 13px;
+}
+.source-row,
+.game-row,
+.jobs details {
+  border-bottom: 1px solid var(--line);
+  padding: 16px 5px;
+  gap: 16px;
+}
+.source-row {
+  display: grid;
+  grid-template-columns: 2fr 1.45fr 1fr auto;
+  align-items: center;
+}
+.source-row > div,
+.game-row > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.source-row b,
+.game-row b,
+.jobs b {
+  font-weight: 590;
+}
+.source-name a {
+  gap: 6px;
+  font-weight: 580;
+  width: fit-content;
+}
+.source-row small,
+.game-row small,
+.jobs small {
+  margin-top: 3px;
+  display: block;
+  overflow-wrap: anywhere;
+}
+.source-row small.warning {
+  grid-column: 1/-1;
+}
+.source-buttons {
+  gap: 14px;
+  justify-content: flex-end;
+}
+.admin .circle {
+  background: var(--wash);
+}
+.admin .circle:hover {
+  background: var(--tint);
+  color: var(--blue);
+}
+.admin .ok {
+  color: #159168;
+}
+.admin .warning {
+  color: #d87a17;
+}
+.game-row > div {
+  flex: 1;
+}
+.art-filters {
+  flex-wrap: wrap;
+}
+.game-row img.boxart {
+  object-fit: contain;
+}
+.game-row img,
+.game-row > span {
+  width: 79px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 9px;
+  background: var(--wash);
+  display: grid;
+  place-items: center;
+}
+.jobs {
+  margin-top: 12px;
+}
+.jobs details {
+  padding: 0;
+}
+.jobs summary {
+  list-style: none;
+  gap: 16px;
+  cursor: pointer;
+  padding: 21px 4px;
+}
+.jobs summary::-webkit-details-marker {
+  display: none;
+}
+.jobs summary > svg:first-child {
+  color: var(--blue);
+}
+.jobs summary > span {
+  margin-left: auto;
+  font-size: 13px;
+}
+.jobs details[open] summary > svg:last-child {
+  transform: rotate(180deg);
+}
+.job-info {
+  padding: 8px 17px;
+  background: var(--wash);
+}
+.job-info:last-child {
+  margin-bottom: 14px;
+}
+.am-form h2 {
+  font-size: 24px;
+  margin: 3px 0 12px;
+}
+.am-form p {
+  line-height: 1.75;
+  margin: 9px 0 18px;
+  overflow-wrap: anywhere;
+}
+.am-form label {
+  display: block;
+  margin: 15px 0;
+  font-weight: 550;
+}
+.am-form select,
+.am-form input,
+.access input {
+  margin: 6px 0 4px;
+  width: 100%;
+  background: var(--wash);
+  padding: 11px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-weight: 400;
+}
+.am-form > .primary {
+  width: 100%;
+}
+.am-form .admin-tools {
+  justify-content: end;
+}
+.form-line {
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+.admin-switch {
+  margin-left: auto;
+  width: 44px;
+  border-radius: 40px;
+  padding: 3px;
+  background: var(--key);
+  justify-content: start;
+}
+.admin-switch span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  transition: transform 0.15s;
+  box-shadow: 0 1px 3px #0003;
+}
+.admin-switch[aria-checked='true'] {
+  background: var(--cta);
+}
+.admin-switch[aria-checked='true'] span {
+  transform: translateX(18px);
+}
+.access {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  max-width: 420px;
+  margin: 35px auto;
+}
+@media (max-width: 930px) {
+  .metrics button {
+    padding: 14px 16px;
+    gap: 2px 9px;
+  }
+  .metrics small {
+    width: 100%;
+  }
+  .source-row {
+    grid-template-columns: 1.5fr 1fr 0.8fr auto;
+  }
+  .admin-title h1 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 700px) {
+  .admin-title {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .admin-title .admin-tools button {
+    flex: 1;
+  }
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 20px 0;
+  }
+  .metrics button {
+    padding: 13px 15px;
+    border-radius: 16px;
+  }
+  .metrics button strong {
+    font-size: 27px;
+  }
+  .metrics button span {
+    font-size: 13px;
+  }
+  .metrics button span svg {
+    width: 16px;
+  }
+  .admin small {
+    font-size: 11px;
+  }
+  .panel-tabs {
+    justify-content: space-between;
+    gap: 4px;
+    margin-top: 20px;
+  }
+  .panel-tabs button {
+    font-size: 13px;
+    gap: 3px;
+  }
+  .filters-bar {
+    gap: 5px;
+    margin: 16px 0;
+  }
+  .filters-bar > button {
+    font-size: 12px;
+    padding: 6px 11px;
+  }
+  .change-card {
+    padding: 16px;
+    border-radius: 15px;
+  }
+  .change-title small {
+    width: 100%;
+    margin-left: 0;
+  }
+  .change-card h3 {
+    font-size: 18px;
+  }
+  .change-description {
+    max-height: 130px;
+  }
+  .admin .change-bottom button {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .change-bottom {
+    gap: 4px;
+  }
+  .change-bottom a {
+    font-size: 12px;
+  }
+  .source-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 15px 2px;
+  }
+  .source-row > div:nth-child(2) {
+    max-width: 134px;
+    text-align: right;
+    font-size: 12px;
+  }
+  .source-row > div:nth-child(3) {
+    font-size: 12px;
+    display: flex;
+    gap: 9px;
+  }
+  .source-row > div:nth-child(3) small {
+    margin: 0;
+  }
+  .source-buttons {
+    gap: 12px;
+  }
+  .game-row {
+    gap: 9px;
+    padding: 11px 0;
+  }
+  .game-row img,
+  .game-row > span {
+    width: 58px;
+    height: 39px;
+  }
+  .admin .game-row button {
+    padding: 0 10px;
+  }
+  .jobs summary {
+    gap: 9px;
+  }
+  .jobs summary > span {
+    min-width: 36px;
+  }
+  .job-info {
+    padding: 8px;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .job-info small {
+    max-width: 50%;
+  }
+}

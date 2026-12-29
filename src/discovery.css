@@ -1,0 +1,335 @@
+.admin .panel-tabs {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  gap: clamp(16px, 2.1vw, 30px);
+}
+.discovery .b-over > div {
+  min-width: 0;
+}
+.discovery-stats,
+.new-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.discovery-stats button {
+  background: var(--wash);
+  padding: 16px 20px;
+  border-radius: 18px;
+  gap: 14px;
+  justify-content: flex-start;
+  text-align: left;
+}
+.discovery-stats button[aria-pressed='true'] {
+  background: var(--tint);
+  color: var(--blue);
+  box-shadow: 0 0 0 1px var(--blue) inset;
+}
+.discovery-stats b,
+.discovery-stats small {
+  display: block;
+}
+.discovery-stats button > svg {
+  margin-left: auto;
+}
+.discovery-stats .source-dot {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+.new-entry {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+}
+.new-title,
+.new-end,
+.new-title a b,
+.found-badges,
+.picked-game,
+.found-tabs,
+.discover-link,
+.new-entry summary {
+  display: flex;
+  align-items: center;
+}
+.new-title {
+  gap: 12px;
+}
+.new-title a {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.new-title a b {
+  font-size: 16px;
+  line-height: 1.35;
+  gap: 5px;
+}
+.new-title a small {
+  display: block;
+  margin-top: 4px;
+}
+.new-title > div {
+  flex: none;
+  text-align: right;
+}
+.new-title time {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+.new-title > div small {
+  font-size: 11px;
+}
+.new-entry p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--fg);
+  overflow-wrap: anywhere;
+  margin-bottom: 15px;
+}
+.new-entry summary {
+  cursor: pointer;
+  gap: 4px;
+  list-style: none;
+  color: var(--sub);
+  font-size: 12px;
+  width: fit-content;
+}
+.new-entry details {
+  margin-bottom: 14px;
+}
+.new-entry details p {
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  background: var(--wash);
+  border-radius: 12px;
+  white-space: pre-wrap;
+}
+.new-entry details[open] svg {
+  transform: rotate(180deg);
+}
+.found-badges {
+  margin: 17px 0 11px;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.found-badges a,
+.found-badges span {
+  font-size: 11px;
+  border-radius: 7px;
+  background: var(--wash);
+  color: var(--sub);
+  padding: 3px 8px;
+  overflow-wrap: anywhere;
+}
+.found-badges a,
+.found-badges span:first-child {
+  background: var(--tint);
+  color: var(--blue);
+}
+.new-end {
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  gap: 11px;
+  justify-content: space-between;
+  padding-top: 13px;
+}
+.new-end small {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.new-end .admin-tools {
+  gap: 16px;
+  flex: none;
+  font-size: 13px;
+}
+.new-end .secondary {
+  padding: 0 14px;
+  height: 34px;
+  font-size: 13px;
+}
+.discovery .filters-bar .input {
+  margin-left: auto;
+  max-width: 260px;
+}
+.discover-mode {
+  height: 36px;
+  background: var(--wash);
+  border-radius: 11px;
+  padding: 0 10px;
+  color: var(--fg);
+  font-size: 13px;
+  max-width: 160px;
+}
+.discover-meta {
+  font-size: 12px;
+  color: var(--sub);
+  margin-top: 5px;
+}
+.discovery .filters-bar {
+  flex-wrap: wrap;
+}
+@media (max-width: 700px) {
+  .discovery .filters-bar input {
+    font-size: 13px;
+  }
+  .discovery .filters-bar .input {
+    flex: 1;
+    min-width: 105px;
+  }
+  .discover-mode {
+    max-width: 138px;
+  }
+  .discovery .filters-bar {
+    row-gap: 10px;
+  }
+  .discovery .filters-bar > button {
+    flex: 1;
+    padding-inline: 9px;
+  }
+}
+.discovery .filters-bar > button {
+  white-space: nowrap;
+}
+.found-tabs {
+  gap: 4px;
+  border-radius: 13px;
+  padding: 4px;
+  background: var(--wash);
+  margin: 18px 0 12px;
+}
+.found-tabs button {
+  flex: 1;
+  font-size: 14px;
+  padding: 8px;
+  border-radius: 10px;
+}
+.found-tabs button[aria-pressed='true'] {
+  background: var(--panel);
+  box-shadow: 0 2px 5px #0001;
+  font-weight: 600;
+}
+.discovery-form textarea,
+.discovery-form > input {
+  resize: vertical;
+  font: inherit;
+  line-height: 1.55;
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--wash);
+  padding: 10px 13px;
+  color: var(--ink);
+  font-weight: 400;
+  margin: 6px 0 10px;
+}
+.picked-game {
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 10px;
+  background: var(--tint);
+  color: var(--blue);
+  border-radius: 10px;
+}
+.picked-game button {
+  margin-left: auto;
+}
+.discover-link {
+  color: var(--blue);
+  gap: 6px;
+  margin: 13px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.discovery .b-runs small {
+  display: block;
+  margin-block: 4px;
+  overflow-wrap: anywhere;
+}
+.discovery .b-runs summary {
+  line-height: 1.8;
+}
+.discovery .b-runs p {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .new-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .discovery .filters-bar {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 700px) {
+  .admin .panel-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    background: var(--wash);
+    border: none;
+    border-radius: 14px;
+    padding: 5px;
+    overflow: visible;
+  }
+  .admin .panel-tabs button {
+    padding: 9px 3px;
+    font-size: 13px;
+    gap: 4px;
+    border-radius: 10px;
+  }
+  .admin .panel-tabs button[aria-pressed='true'] {
+    background: var(--panel);
+    box-shadow: 0 1px 6px #0000000c;
+  }
+  .admin .panel-tabs button[aria-pressed='true']:after {
+    display: none;
+  }
+  .admin .panel-tabs button em {
+    font-size: 11px;
+    padding: 1px 5px;
+  }
+  .admin .panel-tabs button[aria-pressed='true'] {
+    color: var(--blue);
+  }
+  .new-entry {
+    padding: 15px;
+  }
+  .new-title a b {
+    font-size: 14px;
+  }
+  .new-title {
+    gap: 8px;
+  }
+  .new-end .admin-tools {
+    gap: 10px;
+  }
+  .discovery-stats {
+    gap: 10px;
+  }
+  .discovery-stats button {
+    gap: 9px;
+    padding: 13px 10px;
+    border-radius: 14px;
+  }
+  .discovery-stats .source-dot {
+    width: 32px;
+    height: 32px;
+  }
+  .discovery-stats small {
+    font-size: 11px;
+  }
+  .discovery .filters-bar .input {
+    max-width: 100%;
+    flex-basis: 36%;
+  }
+  .discovery .filters-bar > button {
+    font-size: 13px;
+  }
+}

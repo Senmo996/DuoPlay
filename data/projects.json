@@ -1,0 +1,122 @@
+[
+  {
+    "id": "gbads",
+    "name": "GBA DS",
+    "platform": "GBA",
+    "description": "后台同步游戏进度，让地图、人物属性和关卡信息常驻下屏。",
+    "kind": "模拟增强",
+    "version": "v1.9.6",
+    "date": "2026-12-23",
+    "req": "选择兼容的原版游戏。未专门适配的游戏只在主屏显示。",
+    "repository": "https://github.com/kyannon/gba-ds",
+    "guide": "https://github.com/kyannon/gba-ds/wiki/Supported-games"
+  },
+  {
+    "id": "gba-duo",
+    "name": "GBADuo",
+    "platform": "GB · GBC · GBA",
+    "description": "为游戏搭配独立的触控面板，管理道具、装备和战斗指令。",
+    "kind": "模拟增强",
+    "version": "v1.0.8",
+    "date": "2026-12-24",
+    "req": "安装 GBADuo 后，在游戏的面板菜单里选择匹配的 Companion Pack。请先核对游戏代码及地区。",
+    "repository": "https://github.com/khumam/gba-duo",
+    "guide": "https://github.com/khumam/gba-duo"
+  },
+  {
+    "id": "eden",
+    "name": "Eden Duo",
+    "platform": "Switch",
+    "description": "为 Switch 游戏添加交互式地图、实时任务和快捷操作。",
+    "kind": "下屏插件",
+    "version": "v1.4.2",
+    "date": "2026-12-16",
+    "req": "先安装 Eden Duo，再选取对应的 .dsmod.zip 插件。游戏版本和插件要求需要匹配。",
+    "repository": "https://github.com/igawa6/eden-duo",
+    "guide": "https://github.com/igawa6/eden-duo"
+  },
+  {
+    "id": "retrods",
+    "name": "RetroDS",
+    "platform": "SFC · PS1",
+    "description": "从 GBA DS 衍生，为经典作品重现原版地图和菜单。",
+    "kind": "模拟增强",
+    "version": "v2.0.2",
+    "date": "2026-12-23",
+    "req": "使用受支持地区的原版卡带或光盘备份，部分游戏支持触摸操作。",
+    "repository": "https://github.com/iosue-iulianus/retro-ds",
+    "guide": "https://github.com/iosue-iulianus/retro-ds#six-games-so-far"
+  },
+  {
+    "id": "psp",
+    "name": "PPSSPP-Duo",
+    "platform": "PSP",
+    "description": "把赛车仪表、鼓面和战斗信息移到另一块屏幕。",
+    "kind": "模拟增强",
+    "version": "duo-v0.14.0",
+    "date": "2026-12-15",
+    "req": "在设置中开启第二屏幕，运行对应地区和版本的游戏。部分游戏只支持美版或欧版。",
+    "repository": "https://github.com/mkaflowski/PPSSPP-Duo",
+    "guide": "https://github.com/mkaflowski/PPSSPP-Duo#games-with-a-dual-screen-mod"
+  },
+  {
+    "id": "dsnes",
+    "name": "DSnes",
+    "platform": "SFC",
+    "description": "常驻收集记录和实时数据，可用内置模拟器或配合 RetroArch。",
+    "kind": "模拟增强",
+    "version": "v0.17.0",
+    "date": "2026-12-28",
+    "req": "项目尚处测试阶段，部分操作仅能在内置模拟器使用。",
+    "repository": "https://github.com/zhelon/DSnes",
+    "guide": "https://github.com/zhelon/DSnes#supported-games"
+  },
+  {
+    "id": "wii",
+    "name": "WiiDS",
+    "platform": "Wii · NGC",
+    "description": "从赛车地图到行李箱管理，为每款作品设计不同的交互。",
+    "kind": "游戏合集",
+    "version": "v2.1.4",
+    "date": "2026-12-29",
+    "req": "需要对应版本的 Wii 或 GameCube 原版数据。标注预发布的条目需要相应测试版本。",
+    "repository": "https://github.com/Maddex712/WiiDS",
+    "guide": "https://github.com/Maddex712/WiiDS#games"
+  },
+  {
+    "id": "pixel",
+    "name": "Pixel Navigator",
+    "platform": "FC · GBA · PS1 · PS2 等",
+    "description": "探索时在下屏实时定位，配合兼容的模拟器和游戏版本使用。",
+    "kind": "伴侣应用",
+    "version": "v6",
+    "date": "2026-12-17",
+    "req": "请查看项目说明，确认游戏区域版本和模拟器核心。不同作品的跟踪功能有差异。",
+    "repository": "https://github.com/ChimeraGaming/PixelNavigator",
+    "guide": "https://github.com/ChimeraGaming/PixelNavigator#supported-games"
+  },
+  {
+    "id": "emulnk",
+    "name": "EmuLnk",
+    "platform": "跨平台",
+    "description": "通过配套模拟器分支把游戏数据传到独立主题面板。",
+    "kind": "伴侣应用",
+    "version": "",
+    "date": "",
+    "req": "需要项目指定的模拟器分支，以及与游戏版本匹配的主题。",
+    "repository": "https://github.com/EmuLnk/emulnk",
+    "guide": "https://github.com/EmuLnk/emulnk#supported-emulators"
+  },
+  {
+    "id": "droid",
+    "name": "DroidDeck",
+    "platform": "PC",
+    "description": "给掌机上运行的 PC 游戏添加地图、背包和控制面板。",
+    "kind": "下屏插件",
+    "version": "",
+    "date": "",
+    "req": "在 DroidDeck 的 Companion 面板里打开 Packages，按清单安装对应的包和依赖。",
+    "repository": "https://github.com/TheCDJohnson/DroidDeck-Companions",
+    "guide": "https://github.com/TheCDJohnson/DroidDeck-Companions#packages"
+  }
+]

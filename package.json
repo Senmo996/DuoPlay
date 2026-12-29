@@ -1,0 +1,29 @@
+{
+  "name": "duoplay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.17"
+  },
+  "scripts": {
+    "dev": "node server/index.mjs --dev",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "build:pages": "npm run check && node scripts/build-pages.mjs",
+    "start": "node server/index.mjs",
+    "test": "node --test server/*.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.544.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "prettier": "3.6.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}

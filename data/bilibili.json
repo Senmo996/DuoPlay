@@ -1,0 +1,819 @@
+[
+  {
+    "bv": "BV1nV2KzDELC",
+    "mid": "624495554",
+    "author": "某分身",
+    "title": "借助AI，你也可以自己改造双屏游戏！",
+    "time": "2026-12-29T08:33:41.000Z",
+    "seconds": 316,
+    "cover": "https://i1.hdslb.com/bfs/archive/958b31384c84751ada2914e55834675986a1c88e.jpg",
+    "category": "使用教程",
+    "topic": "自己动手改造双屏游戏",
+    "summary": "介绍借助 AI 改造双屏游戏的思路。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1uT2WzUECM",
+    "mid": "2189191",
+    "author": "愈鼎",
+    "title": "《饥荒》双屏掌机实测｜上屏跑图，下屏看地图、查配方、试料理",
+    "time": "2026-12-28T05:13:28.000Z",
+    "seconds": 30,
+    "cover": "https://i1.hdslb.com/bfs/archive/a00ecc9c9e07998a20c52dc6579e7673c86e3606.jpg",
+    "category": "发布更新",
+    "topic": "饥荒 · 双屏版",
+    "summary": "上屏探索，下屏同步地图和营地距离，出门前可以查火炬配方和烹饪材料。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1XA2WzHEAd",
+    "mid": "22238589",
+    "author": "麦克人",
+    "title": "PS2模拟器适配双屏掌机！ARMSX2最新3.1版：双屏游戏新体验",
+    "time": "2026-12-28T04:24:51.000Z",
+    "seconds": 62,
+    "cover": "https://i0.hdslb.com/bfs/archive/e025977c45511940075e48daf38f9bc4713140f3.jpg",
+    "category": "实机演示",
+    "topic": "ARMSX2 双屏演示",
+    "summary": "介绍 PS2 模拟器 ARMSX2 的双屏适配。",
+    "games": [],
+    "projects": [],
+    "version": "3.1"
+  },
+  {
+    "bv": "BV1k7S7ztEsL",
+    "mid": "63650",
+    "author": "知喵~",
+    "title": "25年后，GBA居然也有双屏了！近150款经典游戏迎来进化｜双屏进化论 EP05【B站AI创造公开赛】",
+    "time": "2026-12-28T03:45:00.000Z",
+    "seconds": 1013,
+    "cover": "https://i1.hdslb.com/bfs/archive/10eedf9e6d57b4cad33dbdf2850e1d95c5ff48b4.jpg",
+    "category": "实机演示",
+    "topic": "GBA DS · 双屏进化论",
+    "summary": "介绍地图同步、赛车状态栏和跨屏弹珠台的实现与体验。",
+    "games": [
+      "game-fbd6f97888d1"
+    ],
+    "projects": [
+      "gbads"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1tM2HzgEWE",
+    "mid": "2189191",
+    "author": "愈鼎",
+    "title": "《哈迪斯 DUO》双屏掌机实机演示",
+    "time": "2026-12-28T01:20:53.000Z",
+    "seconds": 29,
+    "cover": "https://i0.hdslb.com/bfs/archive/420cf0e5ddcc0c92100248db71fff02122962f33.jpg",
+    "category": "发布更新",
+    "topic": "哈迪斯 DUO",
+    "summary": "祝福选择联动下屏，查双重祝福的前置条件、武器形态和逃脱记录。",
+    "games": [
+      "hades"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1e625zNEUL",
+    "mid": "18093036",
+    "author": "1MHz掌机社",
+    "title": "老游戏还能这么玩？3DS 宽屏、GBA 宽屏加双屏｜游典 2.50.0",
+    "time": "2026-12-27T07:12:28.000Z",
+    "seconds": 92,
+    "cover": "https://i0.hdslb.com/bfs/archive/27be318f4932355a29e2d97751fbefcbf9793f62.jpg",
+    "category": "发布更新",
+    "topic": "游典 · GBA 宽屏和双屏",
+    "summary": "演示 GBA 双屏上的地图、角色状态与道具，以及 3DS 和 GBA 的宽屏显示。",
+    "version": "2.50.0",
+    "games": [],
+    "projects": []
+  },
+  {
+    "bv": "BV1uD25ztEgY",
+    "mid": "173230",
+    "author": "Listen零叁",
+    "title": "虚拟人生3安卓直装双屏移植版",
+    "time": "2026-12-27T05:33:56.000Z",
+    "seconds": 106,
+    "cover": "https://i1.hdslb.com/bfs/archive/21e2a1825456ae33d6bf5ef389df30d325920925.jpg",
+    "category": "发布更新",
+    "topic": "虚拟人生 3：成长恋曲",
+    "summary": "展示这款角色养成游戏的安卓双屏移植版本。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV15KU6z3ELm",
+    "mid": "18297585",
+    "author": "D777sc",
+    "title": "[汉化发布] 双屏版塞尔达旷野之息 支持RP DUO全系",
+    "time": "2026-12-26T23:00:00.000Z",
+    "seconds": 245,
+    "cover": "https://i0.hdslb.com/bfs/archive/e6b7c15706d725cc94f2a94c74531b23312db2c7.jpg",
+    "category": "汉化适配",
+    "topic": "旷野之息 · 下屏汉化",
+    "summary": "汉化 Eden Duo 下屏伴侣，并为 RP Duo 的 4:3 副屏调整全屏布局。",
+    "games": [
+      "botw"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1rHSJzYEzZ",
+    "mid": "513098175",
+    "author": "三文鱼_F",
+    "title": "一种基于双屏开发的星露谷mod",
+    "time": "2026-12-26T16:30:07.000Z",
+    "seconds": 44,
+    "cover": "https://i1.hdslb.com/bfs/archive/e4890123f5ffb196379895a531860b2c05563d5b.jpg",
+    "category": "发布更新",
+    "topic": "星露谷物语 · 副屏菜单",
+    "summary": "将游戏菜单和地图移到另一块屏幕的独立模组。",
+    "games": [
+      "stardew"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1zZSLzpEoL",
+    "mid": "88550628",
+    "author": "白杨树的神奇小屋",
+    "title": "冬季火炉旁玩p5r双屏天下第一，游戏资源和模拟器见上期",
+    "time": "2026-12-26T07:31:45.000Z",
+    "seconds": 54,
+    "cover": "https://i2.hdslb.com/bfs/archive/1bc7ce5af327a68cb781f1a701f3a77a5f448646.jpg",
+    "category": "实机演示",
+    "topic": "女神异闻录 5 皇家版 · 掌机实录",
+    "summary": "展示双屏运行时的画面与操作。",
+    "games": [
+      "persona"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1PZSMzgEbM",
+    "mid": "400559860",
+    "author": "爱折腾的老鱼",
+    "title": "牧场物语制作中！RP DUO NS双屏模拟器（八）测试游戏为勇者斗恶龙3高清重置版和超级马里奥兄弟齐航",
+    "time": "2026-12-25T13:43:20.000Z",
+    "seconds": 323,
+    "cover": "https://i0.hdslb.com/bfs/archive/7651a804da37c264e44ffe3e6986593d74ea1238.jpg",
+    "category": "实机演示",
+    "topic": "自制下屏插件 · 第八期",
+    "summary": "在 RP Duo 上测试勇者斗恶龙 III 重制版和马力欧与路易吉兄弟齐航。",
+    "games": [
+      "dq",
+      "ml"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1UnStzKEBn",
+    "mid": "88550628",
+    "author": "白杨树的神奇小屋",
+    "title": "双屏玩p5r才是天下第一呀，分享一下双屏ns软件花生模拟器",
+    "time": "2026-12-24T13:55:16.000Z",
+    "seconds": 314,
+    "cover": "https://i2.hdslb.com/bfs/archive/1e80636a1cf459918eefd63224870c96cdfe855c.jpg",
+    "category": "使用教程",
+    "topic": "女神异闻录 5 皇家版 · 双屏设置",
+    "summary": "介绍如何搭配 Peanuts Native 和下屏伴侣。",
+    "games": [
+      "persona"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1CjSbzZEKk",
+    "mid": "553129",
+    "author": "8bit熊猫",
+    "title": "GBA 16：9双屏拓展｜NDS宽屏拓展｜SaveDeck全新扩展玩法",
+    "time": "2026-12-24T12:24:21.000Z",
+    "seconds": 57,
+    "cover": "https://i0.hdslb.com/bfs/archive/698a8605ff3a37df955f7cec6bccbcc0b6babe65.jpg",
+    "category": "发布更新",
+    "topic": "SaveDeck · 双屏拓展",
+    "summary": "展示 GBA 主屏扩展视野、副屏地图和状态显示，并介绍 NDS 宽屏功能。",
+    "version": "",
+    "games": [],
+    "projects": []
+  },
+  {
+    "bv": "BV1KBSpzJEBB",
+    "mid": "1525856380",
+    "author": "爱玩的大F",
+    "title": "Peanuts Native 双屏插件安装教程 双屏版暗黑破坏神3玩起来是一种什么体验",
+    "time": "2026-12-24T00:48:09.000Z",
+    "seconds": 584,
+    "cover": "https://i2.hdslb.com/bfs/archive/cb847cbbcee481c12fbc7604f31481d993f517a8.jpg",
+    "category": "使用教程",
+    "topic": "暗黑破坏神 III · 下屏插件",
+    "summary": "Peanuts Native 的插件安装步骤与游戏实机演示。",
+    "games": [
+      "diablo"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1CaSNz8Er9",
+    "mid": "18297585",
+    "author": "D777sc",
+    "title": "[汉化发布]双屏版最终幻想共鸣支持RP Duo全系",
+    "time": "2026-12-23T23:00:00.000Z",
+    "seconds": 320,
+    "cover": "https://i0.hdslb.com/bfs/archive/161fee64c9d5d3322d7d4f7ad83aec89f5c6c321.jpg",
+    "category": "汉化适配",
+    "topic": "最终幻想共鸣 · 下屏汉化",
+    "summary": "针对 RP Duo 系列调整伴侣界面比例和下屏中文显示。",
+    "games": [
+      "resonance"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1UDSHzHEiy",
+    "mid": "630424732",
+    "author": "神官再次去圆规座写字",
+    "title": "适配中雕的双屏星露谷（带美化版）",
+    "time": "2026-12-23T17:55:16.000Z",
+    "seconds": 163,
+    "cover": "https://i0.hdslb.com/bfs/archive/9170d4eb8e648c2bf7a9669977ddb314ad63b3dd.jpg",
+    "category": "实机演示",
+    "topic": "星露谷物语 · 掌机美化",
+    "summary": "展示 RP Duo Lite Plus 上使用多种模组的界面与存档体验。",
+    "games": [
+      "stardew"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV18QUSzhEj4",
+    "mid": "400559860",
+    "author": "爱折腾的老鱼",
+    "title": "重磅自制下屏插件！RP DUO NS双屏模拟器（七）测试游戏为异度之刃3，勇者斗恶龙创世小玩家1+2",
+    "time": "2026-12-23T11:55:01.000Z",
+    "seconds": 302,
+    "cover": "https://i2.hdslb.com/bfs/archive/dc03db518fcd2c0deccdd7ebbf2169c99bbb9e79.jpg",
+    "category": "发布更新",
+    "topic": "自制下屏插件 · 第七期",
+    "summary": "展示《异度神剑 3》和两部《勇者斗恶龙 创世小玩家》的下屏面板。",
+    "games": [
+      "xc3",
+      "dq1",
+      "dq2"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1ErSNzWEeW",
+    "mid": "18297585",
+    "author": "D777sc",
+    "title": "[汉化发布]双屏版P5R女神异闻录支持RP Duo全系",
+    "time": "2026-12-22T03:46:41.000Z",
+    "seconds": 430,
+    "cover": "https://i0.hdslb.com/bfs/archive/70dbfba6e2f6640caa7be4d384df2e08f3814b0d.jpg",
+    "category": "汉化适配",
+    "topic": "女神异闻录 5 皇家版 · 下屏汉化",
+    "summary": "展示 Eden Duo Companion 中文面板和 RP Duo 4:3 副屏适配。",
+    "games": [
+      "persona"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1LaUpz8Ez5",
+    "mid": "63650",
+    "author": "知喵~",
+    "title": "PSP发售22年后，居然有了第二块屏幕！11款经典游戏迎来双屏进化｜双屏进化论 EP04",
+    "time": "2026-12-22T03:45:00.000Z",
+    "seconds": 560,
+    "cover": "https://i1.hdslb.com/bfs/archive/8451d187ec2c21529d2490a4a547636a4dfa9f28.jpg",
+    "category": "实机演示",
+    "topic": "PPSSPP Duo 双屏体验",
+    "summary": "演示 PSP 游戏的专属下屏交互，以及不同游戏的面板设计。",
+    "games": [],
+    "projects": [
+      "psp"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1hGSAzvEHP",
+    "mid": "1525856380",
+    "author": "爱玩的大F",
+    "title": "星露谷物语双屏模组介绍｜自动寻路、传送等实用功能 这才是真正的养生方式",
+    "time": "2026-12-21T16:31:04.000Z",
+    "seconds": 952,
+    "cover": "https://i1.hdslb.com/bfs/archive/6ab6e0f59c477fb19a3f360d7e06947261ac6c9e.jpg",
+    "category": "实机演示",
+    "topic": "星露谷物语 · 寻路与传送",
+    "summary": "玩家演示愈鼎制作的双屏模组，重点体验自动寻路和传送。",
+    "games": [
+      "stardew"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV17iScz3ErA",
+    "mid": "2189191",
+    "author": "愈鼎",
+    "title": "【土豆兄弟】我把 Steam 创意工坊搬到了掌机下屏！自制双屏助手，支持一键安装创意工坊mod！",
+    "time": "2026-12-21T11:49:17.000Z",
+    "seconds": 179,
+    "cover": "https://i0.hdslb.com/bfs/archive/537342ed1515077787d15869e8774e711791023e.jpg",
+    "category": "发布更新",
+    "topic": "土豆作战台",
+    "summary": "《土豆兄弟》下屏助手，直接浏览 Steam 创意工坊的模组。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1V3UJz7EVC",
+    "mid": "2189191",
+    "author": "愈鼎",
+    "title": "【以撒的结合】我把以撒做成了双屏联动！实时道具识别、隐藏房定位，这下终于不用查攻略了！",
+    "time": "2026-12-19T18:38:57.000Z",
+    "seconds": 51,
+    "cover": "https://i1.hdslb.com/bfs/archive/e0051d1647f7ea5db77a335c3b08404bc256c262.jpg",
+    "category": "发布更新",
+    "topic": "以撒手记",
+    "summary": "下屏显示中文道具效果、楼层地图和隐藏房位置，拾取记录随游戏更新。",
+    "games": [
+      "game-8dd32684d31a"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1QGUJz1EnZ",
+    "mid": "2189191",
+    "author": "愈鼎",
+    "title": "星露谷中文下屏助手又又又更新了-V1.1.1版本",
+    "time": "2026-12-19T18:37:20.000Z",
+    "seconds": 46,
+    "cover": "https://i0.hdslb.com/bfs/archive/8d354836dc58b6171cf77612835e9d9da86f0ed9.jpg",
+    "category": "发布更新",
+    "topic": "星露谷中文下屏助手",
+    "summary": "地图新增自动寻路，点选地标出发，推动摇杆可随时接管。",
+    "games": [
+      "stardew"
+    ],
+    "projects": [],
+    "version": "1.1.1"
+  },
+  {
+    "bv": "BV1nSUjz9ESF",
+    "mid": "385136374",
+    "author": "玩機社",
+    "title": "3ds如果能玩Switch游戏，那应该会是这样！「Eden Duo」",
+    "time": "2026-12-19T16:07:03.000Z",
+    "seconds": 371,
+    "cover": "https://i0.hdslb.com/bfs/archive/d3ebeb46d075c89d9984c359e105bb07da0b914b.jpg",
+    "category": "实机演示",
+    "topic": "Eden Duo · 双屏模拟器",
+    "summary": "展示 Switch 游戏在双屏掌机上的运行效果和插件界面。",
+    "games": [],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1yjUVzUEzF",
+    "mid": "2189191",
+    "author": "愈鼎",
+    "title": "星露谷中文下屏助手1.0.3美化完全版--AYN-Thor-机宣传片",
+    "time": "2026-12-19T06:38:20.000Z",
+    "seconds": 40,
+    "cover": "https://i1.hdslb.com/bfs/archive/0876d6ae5b809dcb9d2555376b4ff1546d3cc02d.jpg",
+    "category": "发布更新",
+    "topic": "星露谷中文下屏助手",
+    "summary": "展示 AYN Thor 的农场手册、工具切换及新版界面。",
+    "games": [
+      "stardew"
+    ],
+    "projects": [],
+    "version": "1.0.3"
+  },
+  {
+    "bv": "BV18HUvzREtA",
+    "mid": "1382921",
+    "author": "墨澜cxlwill",
+    "title": "《金庸群侠传》双屏掌机重置版 正式完整版发布！",
+    "time": "2026-12-18T18:25:32.000Z",
+    "seconds": 1175,
+    "cover": "https://i2.hdslb.com/bfs/archive/abfaa40ca28dca1f3c5e0efe2d1a0490ccd76239.jpg",
+    "category": "发布更新",
+    "topic": "金庸群侠传 · 双屏重制",
+    "summary": "作者介绍正式版相较试玩版在战斗、画面和双屏交互上的改动。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1tWUYz1E1b",
+    "mid": "2189191",
+    "author": "愈鼎",
+    "title": "我用 AI 给索尔掌机写了个《星露谷物语》双屏助手",
+    "time": "2026-12-18T05:53:08.000Z",
+    "seconds": 28,
+    "cover": "https://i0.hdslb.com/bfs/archive/f064a21968892e00e0718327c4b4b981809a590b.jpg",
+    "category": "发布更新",
+    "topic": "星露谷中文下屏助手",
+    "summary": "作者展示用 SMAPI 同步天气、生日、作物成熟和浇水情况。",
+    "games": [
+      "stardew"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1rqmmzuE1q",
+    "mid": "400559860",
+    "author": "爱折腾的老鱼",
+    "title": "RP DUO测试Eden duo NS双屏模拟器（六）测试游戏为宝可梦珍珠、剑盾、ZA、救助队DX。",
+    "time": "2026-12-16T11:54:15.000Z",
+    "seconds": 277,
+    "cover": "https://i1.hdslb.com/bfs/archive/a5b6ca5bfa80d7e7398bb70ac3dc09a1435d5162.jpg",
+    "category": "实机演示",
+    "topic": "Eden Duo · 宝可梦系列",
+    "summary": "在 RP Duo 上测试珍珠、剑盾、Z-A 和救助队 DX 的下屏。",
+    "games": [
+      "pearl",
+      "sword",
+      "shield",
+      "za",
+      "pmd"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1BBUKzHEgp",
+    "mid": "14448574",
+    "author": "BaruaBee",
+    "title": "《仙剑三》×《问情篇》安卓双屏版",
+    "time": "2026-12-15T13:08:59.000Z",
+    "seconds": 94,
+    "cover": "https://i0.hdslb.com/bfs/archive/bdeece2c7b9b8e327ccddf710434ff6d810d9b89.jpg",
+    "category": "发布更新",
+    "topic": "仙剑奇侠传三 ＆ 问情篇",
+    "summary": "基于 Pal3.Unity 的安卓双屏适配，面向 RP Duo Lite Plus 等机型。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1vLUAzzEBP",
+    "mid": "39883473",
+    "author": "看直播找女友",
+    "title": "把以撒做成老3DS双屏！下屏地图+图鉴+点地图传送【AYN Thor】",
+    "time": "2026-12-15T04:14:02.000Z",
+    "seconds": 61,
+    "cover": "https://i1.hdslb.com/bfs/archive/201124656723a01543ff4802cb510fa1f607a48e.jpg",
+    "category": "发布更新",
+    "topic": "以撒 · 下屏手绘地图",
+    "summary": "在索尔上用下屏查道具、点地图传送，还能用铅笔和橡皮作标记。",
+    "games": [
+      "game-8dd32684d31a"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1XYUFz8ER7",
+    "mid": "226837",
+    "author": "ayanami绫波唯",
+    "title": "RP DUO LITE+中雕 花生 peanutsnative 双屏玩最终幻想共鸣 驱动推荐",
+    "time": "2026-12-14T16:09:12.000Z",
+    "seconds": 586,
+    "cover": "https://i0.hdslb.com/bfs/archive/35e8eb8c0d69543b74bd9b0f886649a635afbccf.jpg",
+    "category": "实机演示",
+    "topic": "最终幻想共鸣 · Peanuts Native",
+    "summary": "RP Duo Lite Plus 双屏运行演示和驱动选择。",
+    "games": [
+      "resonance"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1FcUczGE9m",
+    "mid": "226837",
+    "author": "ayanami绫波唯",
+    "title": "VA-11 Hall-A  eden duo模拟器双屏伴侣4：3适应分享 赛博朋克酒保行动 rp duo lite plus",
+    "time": "2026-12-14T15:11:12.000Z",
+    "seconds": 244,
+    "cover": "https://i2.hdslb.com/bfs/archive/fd0e5a0c2cee61da35a599ee507d62f4d64b5880.jpg",
+    "category": "汉化适配",
+    "topic": "赛博朋克酒保行动 · 4:3 面板",
+    "summary": "RP Duo Lite Plus 上的 Eden Duo 下屏比例适配演示。",
+    "games": [
+      "va11"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1sMCyzZETU",
+    "mid": "18093036",
+    "author": "1MHz掌机社",
+    "title": "不是拉伸！33 款 NDS 玩出宽屏，116 款 GBA 玩出双屏！｜ 游典 2.37.0",
+    "time": "2026-12-13T09:36:59.000Z",
+    "seconds": 90,
+    "cover": "https://i0.hdslb.com/bfs/archive/b21fe5b0d99b001daf745b0c56385df4852f2f89.jpg",
+    "category": "发布更新",
+    "topic": "游典 · 双屏适配扩展",
+    "summary": "新增和扩展 GBA 双屏支持，另有 NDS 宽屏显示功能。",
+    "games": [],
+    "projects": [],
+    "version": "2.37.0"
+  },
+  {
+    "bv": "BV1UVCtzJE1Y",
+    "mid": "400559860",
+    "author": "爱折腾的老鱼",
+    "title": "RP DUO测试Eden duo NS双屏模拟器（五）测试游戏为风花雪月结合，银河战士恐惧，最终幻想共鸣和塞尔达织梦岛。",
+    "time": "2026-12-11T10:53:13.000Z",
+    "seconds": 341,
+    "cover": "https://i0.hdslb.com/bfs/archive/f71a5e931d4e698580b4caf3a0643d8bae103be6.jpg",
+    "category": "实机演示",
+    "topic": "Eden Duo · 战棋与冒险",
+    "summary": "测试风花雪月、结合、生存恐惧、最终幻想共鸣和织梦岛。",
+    "games": [
+      "fe",
+      "engage",
+      "dread",
+      "resonance",
+      "awakening"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1U5kYzcEuG",
+    "mid": "63650",
+    "author": "知喵~",
+    "title": "《三国志英杰传》爆改双屏掌机版！支持触屏+实体按键，Retroid Pocket Duo全系通吃|双屏进化论 EP02",
+    "time": "2026-12-10T03:45:00.000Z",
+    "seconds": 241,
+    "cover": "https://i1.hdslb.com/bfs/archive/0bfafcc85316d8113549610eb4630e7232b0bc97.jpg",
+    "category": "发布更新",
+    "topic": "三国志英杰传 · 触控改造",
+    "summary": "在 RP Duo 上重新布局触控、实体按键与战斗资料。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1n3ChzEE2Z",
+    "mid": "2982341",
+    "author": "Blood_roc",
+    "title": "塞尔达/动森等10款Switch大作全变成“3DS”双屏！全套下屏模组包免费发布+手把手教程【RG DDS/RP DUO/Thor】【B站AI创造公开赛】",
+    "time": "2026-12-09T00:00:00.000Z",
+    "seconds": 1848,
+    "cover": "https://i0.hdslb.com/bfs/archive/d36347ddf5c204c66043ddb91015837c5a62adda.jpg",
+    "category": "使用教程",
+    "topic": "Switch 游戏下屏模组",
+    "summary": "介绍塞尔达与动森等作品的下屏模组安装，涵盖 RP Duo、RG DDS 和索尔。",
+    "games": [
+      "ac"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1TjCTzoERS",
+    "mid": "63650",
+    "author": "知喵~",
+    "title": "2026年双屏掌机彻底变天了！第二块屏幕终于不再是摆设 | 双屏进化论 EP01",
+    "time": "2026-12-08T03:45:00.000Z",
+    "seconds": 462,
+    "cover": "https://i1.hdslb.com/bfs/archive/fbce285f37a0bbda7686d4487b29e5e5ad5e99a1.jpg",
+    "category": "实机演示",
+    "topic": "双屏进化论 · 掌机玩法入门",
+    "summary": "从索尔到 RP Duo，介绍社区怎样为单屏游戏设计新的下屏玩法。",
+    "version": "",
+    "games": [],
+    "projects": []
+  },
+  {
+    "bv": "BV145kYzcEkk",
+    "mid": "121364609",
+    "author": "极客Kevin",
+    "title": "双屏版《战神1+2》什么体验？｜RG DS Plus个人适配",
+    "time": "2026-12-05T12:13:16.000Z",
+    "seconds": 110,
+    "cover": "https://i0.hdslb.com/bfs/archive/cb46181bcf8062522d3d99fcb8a865357ef17394.jpg",
+    "category": "发布更新",
+    "topic": "战神 1 ＆ 2 DS",
+    "summary": "作者分享 RG DS Plus 上两部战神的个人适配和下屏页签切换。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV17ZkezSE3P",
+    "mid": "2982341",
+    "author": "Blood_roc",
+    "title": "这才是宝可梦该有的样子！当《宝可梦：剑盾》重回3DS双屏，爷青回！【B站AI创造公开赛】",
+    "time": "2026-12-02T15:37:31.000Z",
+    "seconds": 979,
+    "cover": "https://i1.hdslb.com/bfs/archive/d77110d7b51699ae18f43d9c3c78fa3dfb639a7b.jpg",
+    "category": "汉化适配",
+    "topic": "宝可梦 剑／盾 · 4:3 适配",
+    "summary": "将 Eden Duo 伴侣包重新适配到 1280 × 960 的下屏。",
+    "games": [
+      "sword",
+      "shield"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1LU1vz4Eu7",
+    "mid": "2982341",
+    "author": "Blood_roc",
+    "title": "老任看了连夜发律师函？把Switch版《荒野之息》《王国之泪》硬改成了3DS双屏！【B站AI创造公开赛】",
+    "time": "2026-12-01T16:20:32.000Z",
+    "seconds": 147,
+    "cover": "https://i0.hdslb.com/bfs/archive/f99735e0a6dfef5c1792a504e22c435253cdc4d3.jpg",
+    "category": "发布更新",
+    "topic": "塞尔达传说 · 4:3 下屏适配",
+    "summary": "为旷野之息和王国之泪重新适配 Eden Duo 伴侣包的 4:3 布局。",
+    "games": [
+      "botw",
+      "totk"
+    ],
+    "projects": [
+      "eden"
+    ],
+    "version": ""
+  },
+  {
+    "bv": "BV1vj1DzYE4Z",
+    "mid": "670994596",
+    "author": "非梦nanjing",
+    "title": "掌机双屏玩《王国之泪》！Peanuts Native v0.1.9 搭配Turnip萝卜驱动实测 双屏联动",
+    "time": "2026-11-30T00:55:12.000Z",
+    "seconds": 673,
+    "cover": "https://i0.hdslb.com/bfs/archive/b4cbf5089e4c12e38bc08619e8c7d08f240dc0c3.jpg",
+    "category": "实机演示",
+    "topic": "王国之泪 · Peanuts Native",
+    "summary": "非梦nanjing 分享在 RP Duo 上搭配 Turnip 驱动的双屏运行情况。",
+    "version": "0.1.9",
+    "games": [
+      "totk"
+    ],
+    "projects": []
+  },
+  {
+    "bv": "BV14DyazeEbQ",
+    "mid": "18093036",
+    "author": "1MHz掌机社",
+    "title": "GBA 也能双屏玩了！下屏显示地图、状态｜游典 2.17.0",
+    "time": "2026-11-21T06:55:42.000Z",
+    "seconds": 28,
+    "cover": "https://i1.hdslb.com/bfs/archive/bfb7761ffdc6c2ee05550c9276b9b011bf3b39ac.jpg",
+    "category": "发布更新",
+    "topic": "游典 · GBA 双屏",
+    "summary": "加入 GBA 双屏模式，下屏可显示地图、角色状态和弹珠台延伸画面。",
+    "games": [],
+    "projects": [],
+    "version": "2.17.0"
+  },
+  {
+    "bv": "BV11ByWz6Ea7",
+    "mid": "3747582610247607",
+    "author": "RetroGameCorps",
+    "title": "魔改GBA双屏游戏！？ ！ Dual-Screen GBA is Now a Thing",
+    "time": "2026-11-20T08:13:25.000Z",
+    "seconds": 860,
+    "cover": "https://i0.hdslb.com/bfs/archive/8cfc77014815a67b58d7d36854debebb277712ac.jpg",
+    "category": "实机演示",
+    "topic": "GBA 游戏双屏化",
+    "summary": "Retro Game Corps 演示下屏信息如何改变 GBA 游戏的游玩体验。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV18Wst6oEi4",
+    "mid": "188980394",
+    "author": "糖水special",
+    "title": "《switch游戏3ds化》双屏模拟器安装教程来啦！适用于所有形态掌机。",
+    "time": "2026-11-19T00:18:55.000Z",
+    "seconds": 557,
+    "cover": "https://i0.hdslb.com/bfs/archive/d6ed7c50a01d44fe9233dabcf29571514b371ab8.jpg",
+    "category": "使用教程",
+    "topic": "Switch 双屏模拟器安装",
+    "summary": "从安装到下屏设置，介绍不同形态掌机上的使用方法。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1VZxi68EYF",
+    "mid": "477519426",
+    "author": "HI问风",
+    "title": "GBA游戏双屏玩？poke daisy宝可梦专属模拟器太爽了！",
+    "time": "2026-10-30T12:58:40.000Z",
+    "seconds": 217,
+    "cover": "https://i1.hdslb.com/bfs/archive/a135aeb03e60867e1834b106d34059c84cf657ce.jpg",
+    "category": "实机演示",
+    "topic": "PokeDaisy · 宝可梦双屏体验",
+    "summary": "通过专用模拟器给 GBA 宝可梦增加第二块信息屏。",
+    "games": [],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1mUpU6VEJD",
+    "mid": "2982341",
+    "author": "Blood_roc",
+    "title": "眩晕瘫坐！怒烧8亿Token用GPT6移植的双屏版星露谷物语正式发布！视频结尾有核弹爆炸",
+    "time": "2026-10-15T00:00:00.000Z",
+    "seconds": 790,
+    "cover": "https://i0.hdslb.com/bfs/archive/7fdc76f780094ca2912e05320074b7baacbb84a2.jpg",
+    "category": "发布更新",
+    "topic": "星露谷物语 · RG DS Plus",
+    "summary": "作者发布面向 RG DS Plus 的双屏移植方案。",
+    "games": [
+      "stardew"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1oaHy6yEC5",
+    "mid": "2982341",
+    "author": "Blood_roc",
+    "title": "震惊瘫坐！你绝对没有玩过的星露谷！我用GPT6 Astra移植了双屏版本的星露谷物语！AI还是贵的好使，用着不烧心",
+    "time": "2026-10-07T15:08:16.000Z",
+    "seconds": 580,
+    "cover": "https://i1.hdslb.com/bfs/archive/84bada6ba0720257f96c3d591bd049752eec2526.jpg",
+    "category": "实机演示",
+    "topic": "星露谷物语 · 开发预览",
+    "summary": "作者展示双屏移植的开发中版本，后续已另发发布视频。",
+    "games": [
+      "stardew"
+    ],
+    "projects": [],
+    "version": ""
+  },
+  {
+    "bv": "BV1ndet6MERm",
+    "mid": "2982341",
+    "author": "Blood_roc",
+    "title": "震惊瘫坐！仿佛看到核弹在眼前爆炸！我用GPT6移植了双屏可触摸版《小丑牌》给RGDSplus",
+    "time": "2026-09-19T12:06:07.000Z",
+    "seconds": 785,
+    "cover": "https://i0.hdslb.com/bfs/archive/94414f1d97ab6d373aac5d3c36066caba43fbd20.jpg",
+    "category": "发布更新",
+    "topic": "小丑牌 · 双屏触控版",
+    "summary": "面向 RG DS Plus 的触控玩法改造。",
+    "games": [
+      "balatro"
+    ],
+    "projects": [],
+    "version": ""
+  }
+]

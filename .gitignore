@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-pages/
+.local/
+# Local demo caches. Published builds use the source links from data/.
+public/covers/
+public/preview/
+public/retro/
+*.pem
+*.key
+.npmrc
+*.log
+.env*
+.DS_Store
+*.sqlite*
+*.tsbuildinfo

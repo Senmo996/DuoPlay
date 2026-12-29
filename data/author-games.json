@@ -1,0 +1,338 @@
+{
+  "games": [
+    {
+      "id": "dont-starve",
+      "title": "饥荒",
+      "english": "Don't Starve",
+      "system": "PC",
+      "aliases": "饥荒双屏版 Klei Don't Starve"
+    },
+    {
+      "id": "brotato",
+      "title": "土豆兄弟",
+      "english": "Brotato",
+      "system": "PC",
+      "aliases": "土豆作战台 土豆兄弟"
+    },
+    {
+      "id": "jinyong",
+      "title": "金庸群侠传",
+      "english": "Heroes of Jin Yong",
+      "system": "DOS",
+      "aliases": "金庸奇侠传 金庸群侠传重置版 金庸群侠传重制版"
+    },
+    {
+      "id": "virtual-life-3",
+      "title": "虚拟人生 3：成长恋曲",
+      "english": "Virtual Life 3",
+      "system": "PC",
+      "aliases": "虚拟人生3 虚拟人生三 成长恋曲"
+    },
+    {
+      "id": "sanguo",
+      "title": "三国志英杰传",
+      "english": "Sangokushi Eiketsuden",
+      "system": "PC",
+      "aliases": "三国志 英杰传 三国英杰传"
+    },
+    {
+      "id": "pal3",
+      "title": "仙剑奇侠传三",
+      "english": "Chinese Paladin 3",
+      "system": "PC",
+      "aliases": "仙剑三 仙剑3 仙剑奇侠传3 PAL3"
+    },
+    {
+      "id": "pal3a",
+      "title": "仙剑奇侠传三外传：问情篇",
+      "english": "Chinese Paladin 3 Side Story",
+      "system": "PC",
+      "aliases": "仙剑三外传 仙剑3外传 问情篇 PAL3A 仙剑三"
+    },
+    {
+      "id": "gow-ds",
+      "title": "战神 1 ＆ 2 DS",
+      "english": "God of War 1 + 2 DS",
+      "system": "RG DS Plus",
+      "aliases": "战神1 战神2 战神一 战神二 战神1+2 DS"
+    }
+  ],
+  "releases": {
+    "BV1uT2WzUECM": {
+      "games": [
+        "dont-starve"
+      ],
+      "adapter": {
+        "name": "饥荒双屏版",
+        "note": "AYN Thor 测试版，支持地图定位、营地标记与料理查询。",
+        "github": ""
+      }
+    },
+    "BV17iScz3ErA": {
+      "games": [
+        "brotato"
+      ],
+      "adapter": {
+        "name": "土豆作战台",
+        "note": "需要 Steam 版游戏。作者的中文下屏助手支持浏览与管理创意工坊模组。",
+        "github": ""
+      }
+    },
+    "BV18HUvzREtA": {
+      "games": [
+        "jinyong"
+      ],
+      "adapter": {
+        "name": "双屏重制版",
+        "note": "作者发布了双屏掌机版本，另有安卓通用测试版。",
+        "github": ""
+      }
+    },
+    "BV1uD25ztEgY": {
+      "games": [
+        "virtual-life-3"
+      ],
+      "adapter": {
+        "name": "安卓双屏移植",
+        "note": "作者说明完整运行仍有兼容性问题，视频结合了 PC 画面与模拟器演示。",
+        "github": ""
+      }
+    },
+    "BV1U5kYzcEuG": {
+      "games": [
+        "sanguo"
+      ],
+      "adapter": {
+        "name": "触控与实体按键版",
+        "note": "面向 Retroid Pocket Duo 系列，支持触控与实体按键。",
+        "github": ""
+      }
+    },
+    "BV1BBUKzHEgp": {
+      "games": [
+        "pal3",
+        "pal3a"
+      ],
+      "adapter": {
+        "name": "Pal3.Unity Duo",
+        "note": "正传和外传分别提供导入工具，需自备对应游戏文件。",
+        "github": "https://github.com/BaruaBee/Pal3.Unity-Duo/releases"
+      }
+    },
+    "BV145kYzcEkk": {
+      "games": [
+        "gow-ds"
+      ],
+      "adapter": {
+        "name": "战神双屏合集",
+        "note": "基于 NextOS Ports 的个人适配，针对安伯尼克 RG DS Plus。",
+        "github": ""
+      }
+    },
+    "BV1tM2HzgEWE": {
+      "games": [
+        "hades"
+      ],
+      "adapter": {
+        "name": "哈迪斯 DUO",
+        "note": "支持下屏查询祝福前置与武器记录。",
+        "github": ""
+      }
+    },
+    "BV15KU6z3ELm": {
+      "games": [
+        "botw"
+      ],
+      "adapter": {
+        "name": "Eden Duo 下屏汉化",
+        "note": "适配 RP Duo 系列的 4:3 下屏。",
+        "github": ""
+      }
+    },
+    "BV1CaSNz8Er9": {
+      "games": [
+        "resonance"
+      ],
+      "adapter": {
+        "name": "Eden Duo 下屏汉化",
+        "note": "适配 RP Duo 系列的 4:3 下屏。",
+        "github": ""
+      }
+    },
+    "BV1ErSNzWEeW": {
+      "games": [
+        "persona"
+      ],
+      "adapter": {
+        "name": "Eden Duo 下屏汉化",
+        "note": "适配 RP Duo 系列的 4:3 下屏。",
+        "github": ""
+      }
+    },
+    "BV1rHSJzYEzZ": {
+      "games": [
+        "stardew"
+      ],
+      "adapter": {
+        "name": "副屏菜单模组",
+        "note": "",
+        "github": ""
+      }
+    },
+    "BV1V3UJz7EVC": {
+      "games": [
+        "game-8dd32684d31a"
+      ],
+      "adapter": {
+        "name": "以撒手记",
+        "note": "支持中文道具说明和隐藏房定位。",
+        "github": "",
+        "system": "PC"
+      }
+    },
+    "BV1vLUAzzEBP": {
+      "games": [
+        "game-8dd32684d31a"
+      ],
+      "adapter": {
+        "name": "Schoolbag 3DS",
+        "note": "支持忏悔及忏悔+，搭配作者的下屏应用。",
+        "github": "",
+        "system": "PC"
+      }
+    },
+    "BV1QGUJz1EnZ": {
+      "games": [
+        "stardew"
+      ],
+      "adapter": {
+        "name": "星露谷中文下屏助手",
+        "note": "适用于通过 Cinderbox 运行的 PC 版游戏，使用 SMAPI。",
+        "github": ""
+      }
+    },
+    "BV1yjUVzUEzF": {
+      "games": [
+        "stardew"
+      ],
+      "adapter": {
+        "name": "星露谷中文下屏助手",
+        "note": "",
+        "github": ""
+      }
+    },
+    "BV1tWUYz1E1b": {
+      "games": [
+        "stardew"
+      ],
+      "adapter": {
+        "name": "星露谷中文下屏助手",
+        "note": "",
+        "github": ""
+      }
+    },
+    "BV1mUpU6VEJD": {
+      "games": [
+        "stardew"
+      ],
+      "adapter": {
+        "name": "RG DS Plus 双屏移植",
+        "note": "面向安伯尼克 RG DS Plus，需自备原版文件。",
+        "github": "https://github.com/LPF970915/Stardew-Valley-for-RGDSplus/releases"
+      }
+    },
+    "BV1oaHy6yEC5": {
+      "games": [
+        "stardew"
+      ],
+      "adapter": {
+        "name": "RG DS Plus 双屏移植",
+        "note": "",
+        "github": ""
+      }
+    },
+    "BV1ndet6MERm": {
+      "games": [
+        "balatro"
+      ],
+      "adapter": {
+        "name": "RG DS Plus 触控版",
+        "note": "双屏触控适配包，不包含游戏本体。",
+        "github": "https://github.com/LPF970915/Balatro-for-RGDSplus/releases"
+      }
+    },
+    "BV17ZkezSE3P": {
+      "games": [
+        "sword",
+        "shield"
+      ],
+      "adapter": {
+        "name": "4:3 下屏伴侣包",
+        "note": "针对 1280 × 960 分辨率重新布局的下屏插件。",
+        "github": ""
+      }
+    },
+    "BV1LU1vz4Eu7": {
+      "games": [
+        "botw",
+        "totk"
+      ],
+      "adapter": {
+        "name": "4:3 下屏伴侣包",
+        "note": "针对 1280 × 960 分辨率重新布局的下屏插件。",
+        "github": ""
+      }
+    },
+    "BV1PZSMzgEbM": {
+      "games": [
+        "dq",
+        "ml"
+      ],
+      "adapter": {
+        "name": "老鱼下屏插件",
+        "note": "提供不同屏幕比例的下屏插件，需匹配相应运行环境。",
+        "github": ""
+      }
+    },
+    "BV18QUSzhEj4": {
+      "games": [
+        "xc3",
+        "dq1",
+        "dq2"
+      ],
+      "adapter": {
+        "name": "老鱼下屏插件",
+        "note": "提供不同屏幕比例的下屏插件，需匹配相应运行环境。",
+        "github": ""
+      }
+    },
+    "BV1rqmmzuE1q": {
+      "games": [
+        "pearl",
+        "sword",
+        "shield",
+        "za",
+        "pmd"
+      ],
+      "adapter": {
+        "name": "老鱼下屏插件",
+        "note": "提供不同屏幕比例的下屏插件，需匹配相应运行环境。",
+        "github": ""
+      }
+    },
+    "BV1UVCtzJE1Y": {
+      "games": [
+        "fe",
+        "engage",
+        "dread",
+        "resonance",
+        "awakening"
+      ],
+      "adapter": {
+        "name": "老鱼下屏插件",
+        "note": "提供不同屏幕比例的下屏插件，需匹配相应运行环境。",
+        "github": ""
+      }
+    }
+  }
+}

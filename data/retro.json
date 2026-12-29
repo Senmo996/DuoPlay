@@ -1,0 +1,986 @@
+{
+ "GBA|Advance Wars": [
+  "f91be9f945ec7df.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Advance%20Wars%20%28USA%29.png"
+ ],
+ "GBA|Advance Wars 2: Black Hole Rising": [
+  "aef78e30542bc40.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Advance%20Wars%202%20-%20Black%20Hole%20Rising%20%28USA%29.png"
+ ],
+ "GBA|Apotris": [
+  "5c62d369751aaf6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Apotris%20%28World%29%20%28v3.4.5%29.png"
+ ],
+ "GBA|Baldur's Gate: Dark Alliance": [
+  "0c131138589ccd4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Baldur%27s%20Gate%20-%20Dark%20Alliance%20%28USA%29.png"
+ ],
+ "GBA|Banjo-Kazooie: Grunty's Revenge": [
+  "23b8d152217db4d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Banjo-Kazooie%20-%20Grunty%27s%20Revenge%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Banjo-Pilot": [
+  "fefcb78ea5d7956.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Banjo-Pilot%20%28USA%29.png"
+ ],
+ "GBA|Boktai: The Sun Is in Your Hand": [
+  "4078425abcfb5c1.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Boktai%20-%20The%20Sun%20Is%20in%20Your%20Hand%20%28USA%29.png"
+ ],
+ "GBA|Breath of Fire": [
+  "96265d9f2eca85a.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Breath%20of%20Fire%20%28USA%29.png"
+ ],
+ "GBA|Breath of Fire II": [
+  "a0abb1019081ed5.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Breath%20of%20Fire%20II%20%28USA%29.png"
+ ],
+ "GBA|Car Battler Joe": [
+  "8b6a50795d33d19.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Car%20Battler%20Joe%20%28USA%29.png"
+ ],
+ "GBA|Cartoon Network Speedway": [
+  "c1a6957f5e6d4e3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Cartoon%20Network%20Speedway%20%28USA%29.png"
+ ],
+ "GBA|Castlevania: Aria of Sorrow": [
+  "e33e46aecc5a3a4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Castlevania%20-%20Aria%20of%20Sorrow%20%28USA%29.png"
+ ],
+ "GBA|Castlevania: Aria of Sorrow (Russian fan translation, Shedevr)": [
+  "e33e46aecc5a3a4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Castlevania%20-%20Aria%20of%20Sorrow%20%28USA%29.png"
+ ],
+ "GBA|Castlevania: Circle of the Moon": [
+  "b66dc9d678a646c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Castlevania%20-%20Circle%20of%20the%20Moon%20%28USA%29.png"
+ ],
+ "GBA|Castlevania: Harmony of Dissonance": [
+  "b38ac12d1631942.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Castlevania%20-%20Harmony%20of%20Dissonance%20%28USA%29.png"
+ ],
+ "GBA|Classic NES Series: Metroid": [
+  "3b77f83f059d3d6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Classic%20NES%20Series%20-%20Metroid%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Crash Bandicoot 2: N-Tranced": [
+  "c0d76f73446a05d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Crash%20Bandicoot%202%20-%20N-Tranced%20%28USA%29.png"
+ ],
+ "GBA|Crash Bandicoot Purple: Ripto's Rampage": [
+  "252387485373324.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Crash%20Bandicoot%20Purple%20-%20Ripto%27s%20Rampage%20%28USA%29.png"
+ ],
+ "GBA|Crash Bandicoot: The Huge Adventure": [
+  "33b8625cb92d188.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Crash%20Bandicoot%20-%20The%20Huge%20Adventure%20%28USA%29.png"
+ ],
+ "GBA|Crash Nitro Kart": [
+  "92c10feb318626c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Crash%20Nitro%20Kart%20%28USA%29.png"
+ ],
+ "GBA|Cruis'n Velocity": [
+  "154b5251b905c6b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Cruis%27n%20Velocity%20%28USA%29%20%28Beta%29.png"
+ ],
+ "GBA|Custom Robo GX": [
+  "c5723b9d6278988.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Custom%20Robo%20GX%20%28Japan%29.png"
+ ],
+ "GBA|DK: King of Swing": [
+  "19d7039dde04d59.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/DK%20-%20King%20of%20Swing%20%28USA%29.png"
+ ],
+ "GBA|Densetsu no Stafy": [
+  "ee6f78aa71aa77c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Densetsu%20no%20Stafy%20%28Japan%29.png"
+ ],
+ "GBA|Densetsu no Stafy 2": [
+  "4075a655089e00d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Densetsu%20no%20Stafy%202%20%28Japan%29.png"
+ ],
+ "GBA|Densetsu no Stafy 3": [
+  "763020a40bcbc9d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Densetsu%20no%20Stafy%203%20%28Japan%29.png"
+ ],
+ "GBA|Digimon Racing": [
+  "6bf02f4a18cdc50.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Digimon%20Racing%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Donkey Kong Country": [
+  "3d6de43f15f9ade.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Donkey%20Kong%20Country%20%28USA%29.png"
+ ],
+ "GBA|Donkey Kong Country 2": [
+  "5dfd6218038004d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Donkey%20Kong%20Country%202%20%28USA%29.png"
+ ],
+ "GBA|Dragon Ball Z: Buu's Fury": [
+  "6141816ebe521b1.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Dragon%20Ball%20Z%20-%20Buu%27s%20Fury%20%28USA%29.png"
+ ],
+ "GBA|Dragon Ball Z: Buu’s Fury": [
+  "6141816ebe521b1.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Dragon%20Ball%20Z%20-%20Buu%27s%20Fury%20%28USA%29.png"
+ ],
+ "GBA|Dragon Ball Z: The Legacy of Goku": [
+  "bfe1ff226a4dd1e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Dragon%20Ball%20Z%20-%20The%20Legacy%20of%20Goku%20%28USA%29.png"
+ ],
+ "GBA|Dragon Ball Z: The Legacy of Goku II": [
+  "32729b76810decf.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Dragon%20Ball%20Z%20-%20The%20Legacy%20of%20Goku%20II%20%28USA%29.png"
+ ],
+ "GBA|Dragon Ball: Advanced Adventure": [
+  "3c491ffdd446333.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Dragon%20Ball%20-%20Advanced%20Adventure%20%28USA%29.png"
+ ],
+ "GBA|Duel Masters: Kaijudo Showdown": [
+  "e2b3847f8e7aa8b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Duel%20Masters%20-%20Kaijudo%20Showdown%20%28USA%29.png"
+ ],
+ "GBA|Duel Masters: Sempai Legends": [
+  "a8367e79fa970fd.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Duel%20Masters%20-%20Sempai%20Legends%20%28USA%29.png"
+ ],
+ "GBA|Duel Masters: Shadow of the Code": [
+  "0b56f1550903316.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Duel%20Masters%20-%20Shadow%20of%20the%20Code%20%28USA%29.png"
+ ],
+ "GBA|Eragon": [
+  "f457437ec727a5e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Eragon%20%28USA%29.png"
+ ],
+ "GBA|F-Zero Climax": [
+  "a11148275e84d21.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/F-Zero%20-%20Climax%20%28USA%29.png"
+ ],
+ "GBA|F-Zero: GP Legend": [
+  "0d9f6a6730c7b33.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/F-Zero%20-%20GP%20Legend%20%28USA%29.png"
+ ],
+ "GBA|Final Fantasy I & II: Dawn of Souls": [
+  "a189b4ee3c7a62c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Final%20Fantasy%20I%20_%20II%20-%20Dawn%20of%20Souls%20%28USA%29.png"
+ ],
+ "GBA|Final Fantasy IV Advance": [
+  "39bad3ef69b41ba.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Final%20Fantasy%20IV%20Advance%20%28USA%29.png"
+ ],
+ "GBA|Final Fantasy Tactics Advance": [
+  "e6b4180f34601cb.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Final%20Fantasy%20Tactics%20Advance%20%28USA%29.png"
+ ],
+ "GBA|Final Fantasy V Advance": [
+  "a4a178f727048d6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Final%20Fantasy%20V%20Advance%20%28USA%29.png"
+ ],
+ "GBA|Final Fantasy VI Advance": [
+  "ee6ba0f4cfb7d73.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Final%20Fantasy%20VI%20Advance%20%28USA%29.png"
+ ],
+ "GBA|Fire Emblem": [
+  "66843e1f87e0691.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Fire%20Emblem%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|Fire Emblem: Fuuin no Tsurugi": [
+  "51c155dbfdb38a9.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Fire%20Emblem%20-%20Fuuin%20no%20Tsurugi%20%28Japan%29.png"
+ ],
+ "GBA|Fire Emblem: The Sacred Stones": [
+  "b0a0ddd674a3c1b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Fire%20Emblem%20-%20The%20Sacred%20Stones%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|GT Advance 2: Rally Racing": [
+  "0ecdde747461657.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/GT%20Advance%202%20-%20Rally%20Racing%20%28USA%29.png"
+ ],
+ "GBA|GT Advance 3: Pro Concept Racing": [
+  "9489727bda89a15.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/GT%20Advance%203%20-%20Pro%20Concept%20Racing%20%28USA%29.png"
+ ],
+ "GBA|GT Advance Championship Racing": [
+  "1af5370f62f7808.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/GT%20Advance%20-%20Championship%20Racing%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Godzilla: Domination!": [
+  "0aca565422558fb.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Godzilla%20-%20Domination%21%20%28USA%29.png"
+ ],
+ "GBA|Grand Theft Auto Advance": [
+  "3774cbc3da5a9a3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Grand%20Theft%20Auto%20Advance%20%28USA%29.png"
+ ],
+ "GBA|Gunstar Super Heroes": [
+  "0e2c11eda279702.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Gunstar%20Super%20Heroes%20%28USA%29.png"
+ ],
+ "GBA|Hardcore Pinball": [
+  "e6887fdd3cbcf6d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Hardcore%20Pinball%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Harry Potter and the Prisoner of Azkaban": [
+  "3370a9bacacecd3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa%29.png"
+ ],
+ "GBA|Harvest Moon: Friends of Mineral Town": [
+  "41ea7f994ae2a81.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Harvest%20Moon%20-%20Friends%20of%20Mineral%20Town%20%28USA%29.png"
+ ],
+ "GBA|Harvest Moon: More Friends of Mineral Town": [
+  "9a1c4aa149569a3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Harvest%20Moon%20-%20More%20Friends%20of%20Mineral%20Town%20%28USA%29.png"
+ ],
+ "GBA|Jet Grind Radio": [
+  "d5726f8600d65b0.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Jet%20Grind%20Radio%20%28USA%29.png"
+ ],
+ "GBA|Kingdom Hearts: Chain of Memories": [
+  "6623bffa2fb57d1.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Kingdom%20Hearts%20-%20Chain%20of%20Memories%20%28USA%29.png"
+ ],
+ "GBA|Kirby & The Amazing Mirror": [
+  "6b93e1d43b66454.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Kirby%20_%20The%20Amazing%20Mirror%20%28USA%29.png"
+ ],
+ "GBA|Konami Krazy Racers": [
+  "9766e0e6338c5a4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Konami%20Krazy%20Racers%20%28USA%29.png"
+ ],
+ "GBA|Kurukuru Kururin": [
+  "6a2d329db06a172.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Kurukuru%20Kururin%20%28Europe%29.png"
+ ],
+ "GBA|Lady Sia": [
+  "a9655f63653416d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Lady%20Sia%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png"
+ ],
+ "GBA|Lufia: The Ruins of Lore": [
+  "2d85f20f164b49f.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Lufia%20-%20The%20Ruins%20of%20Lore%20%28USA%29.png"
+ ],
+ "GBA|MOTHER 1+2": [
+  "630c8214c2cb30a.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mother%201%2B2%20%28USA%29.png"
+ ],
+ "GBA|MOTHER 3": [
+  "db01f717c179a5a.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mother%203%20%28USA%29.png"
+ ],
+ "GBA|Madagascar": [
+  "e2b8d6de331659c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Madagascar%20%28USA%29.png"
+ ],
+ "GBA|Magical Vacation": [
+  "bc1300fb41baa45.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Magical%20Vacation%20%28Japan%29.png"
+ ],
+ "GBA|Mario & Luigi: Superstar Saga": [
+  "6eef809b2e479af.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mario%20_%20Luigi%20-%20Superstar%20Saga%20%28USA%29.png"
+ ],
+ "GBA|Mario Golf: Advance Tour": [
+  "52f4e25fbb87f10.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mario%20Golf%20-%20Advance%20Tour%20%28USA%29.png"
+ ],
+ "GBA|Mario Kart: Super Circuit": [
+  "62a0b871d18dc14.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mario%20Kart%20-%20Super%20Circuit%20%28USA%29.png"
+ ],
+ "GBA|Mario Party Advance": [
+  "fc314d639459ada.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mario%20Party%20Advance%20%28USA%29.png"
+ ],
+ "GBA|Mario Pinball Land": [
+  "d40ffdfeebd184d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mario%20Pinball%20Land%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|Mario Power Tennis": [
+  "8da6e19d52207ed.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mario%20Power%20Tennis%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Mario vs. Donkey Kong": [
+  "21e5cc1b0d42242.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mario%20vs.%20Donkey%20Kong%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|Max Payne": [
+  "7860f4b22e55dc0.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Max%20Payne%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network": [
+  "c5864e60ae288cf.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 2": [
+  "c8bff4a8e1b75e9.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%202%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 4 Red Sun": [
+  "1f7be291e8b8a1b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%204%20-%20Red%20Sun%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 5 Team Colonel": [
+  "9d9ed94a521c09e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%205%20-%20Team%20Colonel%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 6 Cybeast Gregar": [
+  "c89f84953dbc759.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%206%20-%20Cybeast%20Gregar%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Zero": [
+  "c4a72c1f67c3821.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20Zero%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Mother 3 (English fan translation)": [
+  "db01f717c179a5a.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mother%203%20%28USA%29.png"
+ ],
+ "GBA|Moto Racer Advance": [
+  "1d4b08262be86fc.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Moto%20Racer%20Advance%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Muppet Pinball Mayhem": [
+  "0691c4edd761d79.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Muppet%20Pinball%20Mayhem%20%28USA%29.png"
+ ],
+ "GBA|Nicktoons Racing": [
+  "0d49ff09a474085.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Nicktoons%20Racing%20%28USA%29.png"
+ ],
+ "GBA|Ninja Five-O": [
+  "40bee44609b42dc.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Ninja%20Five-O%20%28USA%29.png"
+ ],
+ "GBA|Ottifanten Pinball": [
+  "47d7ed43ed127e3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Ottifanten%20Pinball%20%28Germany%29.png"
+ ],
+ "GBA|Pac-Man Pinball Advance": [
+  "937c379d9259f92.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pac-Man%20Pinball%20Advance%20%28USA%29.png"
+ ],
+ "GBA|Pinball Challenge Deluxe": [
+  "594523b7dd4b74d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pinball%20Challenge%20Deluxe%20%28Europe%29.png"
+ ],
+ "GBA|Pinball Tycoon": [
+  "4ca7ae2191572b9.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pinball%20Tycoon%20%28USA%29.png"
+ ],
+ "GBA|Pokémon Emerald": [
+  "44ce6f71642c02d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20Emerald%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Pokémon FireRed": [
+  "38fe722dd900632.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20FireRed%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Pokémon FireRed and LeafGreen": [
+  "38fe722dd900632.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20FireRed%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Pokémon LeafGreen": [
+  "335223501894f8c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20LeafGreen%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Pokémon Mystery Dungeon: Red Rescue Team": [
+  "ee461b07afc48e3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20Mystery%20Dungeon%20-%20Red%20Rescue%20Team%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|Pokémon Pinball: Ruby & Sapphire": [
+  "634dd920098b69b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20Pinball%20-%20Ruby%20_%20Sapphire%20%28USA%29.png"
+ ],
+ "GBA|Pokémon Ruby": [
+  "be48701b75d379e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20Ruby%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Pokémon Ruby, Sapphire and Emerald": [
+  "44ce6f71642c02d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20Emerald%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Pokémon Sapphire": [
+  "71573c8d85aa2a5.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20Sapphire%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Racing Gears Advance": [
+  "0318412b4b4020f.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Racing%20Gears%20Advance%20%28USA%29.png"
+ ],
+ "GBA|Rebelstar: Tactical Command": [
+  "86e42fe66eec4ec.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Rebelstar%20-%20Tactical%20Command%20%28USA%29.png"
+ ],
+ "GBA|River City Ransom EX": [
+  "6bae617d0d15bc4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/River%20City%20Ransom%20EX%20%28USA%29.png"
+ ],
+ "GBA|SEGA Rally Championship": [
+  "e022d0d9e2ce7c4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/SEGA%20Rally%20Championship%20%28USA%29.png"
+ ],
+ "GBA|Samurai Jack: The Amulet of Time": [
+  "ec79745aa11f705.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Samurai%20Jack%20-%20The%20Amulet%20of%20Time%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Shantae Advance: Risky Revolution": [
+  "f8709148bd550fc.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Shantae%20Advance%20-%20Risky%20Revolution%20%28World%29%20%28Limited%20Run%20Games%29.png"
+ ],
+ "GBA|Shin Megami Tensei": [
+  "a2e2b3da354a1a3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Shin%20Megami%20Tensei%20%28Japan%29.png"
+ ],
+ "GBA|Shin Megami Tensei II": [
+  "6007dbd866906fb.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Shin%20Megami%20Tensei%20II%20%28Japan%29.png"
+ ],
+ "GBA|Slime Morimori Dragon Quest: Shougeki no Shippo Dan": [
+  "de3371a410f61aa.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Slime%20Morimori%20Dragon%20Quest%20-%20Shougeki%20no%20Shippo%20Dan%20%28Japan%29.png"
+ ],
+ "GBA|Smuggler's Run": [
+  "8c9979f00b1d2b4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Smuggler%27s%20Run%20%28USA%29.png"
+ ],
+ "GBA|Sonic Advance": [
+  "ce739d3de0d9f5d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Sonic%20Advance%20%28USA%29%20%28En%2CJa%29.png"
+ ],
+ "GBA|Sonic Advance 2": [
+  "82d8fa598ac01d5.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Sonic%20Advance%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Sonic Advance 3": [
+  "aa18e9e6fa5b314.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Sonic%20Advance%203%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Sonic Pinball Party": [
+  "7ecc6c2b4698f17.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Sonic%20Pinball%20Party%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Spider-Man: Mysterio's Menace": [
+  "12af40889a29327.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Spider-Man%20-%20Mysterio%27s%20Menace%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Spyro 2: Season of Flame": [
+  "214bbdaa9e205c6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Spyro%202%20-%20Season%20of%20Flame%20%28USA%29.png"
+ ],
+ "GBA|Spyro: Attack of the Rhynocs": [
+  "33010d2aeb4045c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Spyro%20-%20Attack%20of%20the%20Rhynocs%20%28USA%29.png"
+ ],
+ "GBA|Spyro: Season of Ice": [
+  "58208c42da2ac04.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Spyro%20-%20Season%20of%20Ice%20%28USA%29.png"
+ ],
+ "GBA|Star Wars Episode III: Revenge of the Sith": [
+  "950b1a50fa03957.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Star%20Wars%20-%20Episode%20III%20-%20Revenge%20of%20the%20Sith%20%28USA%29%20%28En%2CFr%2CEs%29.png"
+ ],
+ "GBA|Street Fighter Alpha 3": [
+  "e5b761d9da1b99c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Street%20Fighter%20Alpha%203%20%28USA%29.png"
+ ],
+ "GBA|Summon Night: Swordcraft Story": [
+  "e7fb12508ea6524.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Summon%20Night%20-%20Swordcraft%20Story%20%28USA%29.png"
+ ],
+ "GBA|Summon Night: Swordcraft Story 2": [
+  "fc1b220caab8e58.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Summon%20Night%20-%20Swordcraft%20Story%202%20%28USA%29.png"
+ ],
+ "GBA|Super Mario Advance": [
+  "7e22942a7032806.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20Advance%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Super Mario Advance 2: Super Mario World": [
+  "6a3f990320ef0aa.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|Super Mario Advance 3: Yoshi's Island": [
+  "fbdec378928a8a2.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20Advance%203%20-%20Yoshi%27s%20Island%20%28USA%29.png"
+ ],
+ "GBA|Super Mario Advance 4: Super Mario Bros. 3": [
+  "09a323c7d5169c6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20Advance%204%20-%20Super%20Mario%20Bros.%203%20%28USA%29.png"
+ ],
+ "GBA|Super Monkey Ball Jr.": [
+  "cf71fd64b04a931.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Monkey%20Ball%20Jr.%20%28USA%29.png"
+ ],
+ "GBA|Sword of Mana": [
+  "8f0ef6858355a72.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Sword%20of%20Mana%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|TOCA World Touring Cars": [
+  "07ad7f8262c64e0.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/TOCA%20World%20Touring%20Cars%20%28Europe%29.png"
+ ],
+ "GBA|Tactics Ogre: The Knight of Lodis": [
+  "1ed626c74ba1312.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Tactics%20Ogre%20-%20The%20Knight%20of%20Lodis%20%28USA%29.png"
+ ],
+ "GBA|Tales of Phantasia": [
+  "e32632f27cc9e52.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Tales%20of%20Phantasia%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|The Legend of Zelda: A Link to the Past & Four Swords": [
+  "c5fee90e3abf4fc.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20_%20Four%20Swords%20%28USA%29.png"
+ ],
+ "GBA|The Legend of Zelda: The Minish Cap": [
+  "a5b3cb211d90d20.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20%28USA%29.png"
+ ],
+ "GBA|The Lord of the Rings: The Return of the King": [
+  "8e79ac3bcf84fe3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Return%20of%20the%20King%20%28USA%29.png"
+ ],
+ "GBA|The Lord of the Rings: The Two Towers": [
+  "883392a8d9431f5.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Two%20Towers%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png"
+ ],
+ "GBA|The Pinball of the Dead": [
+  "09e10ba39e1b0c8.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pinball%20of%20the%20Dead%2C%20The%20%28USA%29.png"
+ ],
+ "GBA|Tom Clancy's Rainbow Six: Rogue Spear": [
+  "a9c560ca665adf6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Tom%20Clancy%27s%20Rainbow%20Six%20-%20Rogue%20Spear%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Tony Hawk's Pro Skater 2": [
+  "6fd955a0428f8ed.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Tony%20Hawk%27s%20Pro%20Skater%202%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Tony Hawk's Pro Skater 3": [
+  "d6ef8e3477b91cb.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Tony%20Hawk%27s%20Pro%20Skater%203%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Top Gear Rally": [
+  "7136cc76409a153.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Top%20Gear%20Rally%20%28USA%29.png"
+ ],
+ "GBA|V-Rally 3": [
+  "7305e3f0996c639.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/V-Rally%203%20%28USA%29%20%28En%2CFr%2CEs%29.png"
+ ],
+ "GBA|Wario Land 4": [
+  "d1f88874adfb4d0.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Wario%20Land%204%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|WarioWare: Twisted!": [
+  "697edd2cc2aacb5.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/WarioWare%20-%20Twisted%21%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|Yu-Gi-Oh! 7 Trials to Glory: World Championship Tournament 2005": [
+  "af3718cf1959c39.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Yu-Gi-Oh%21%20-%207%20Trials%20to%20Glory%20-%20World%20Championship%20Tournament%202005%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Yu-Gi-Oh! GX: Duel Academy": [
+  "d96ffd7cf6b44bc.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Yu-Gi-Oh%21%20GX%20-%20Duel%20Academy%20%28USA%29.png"
+ ],
+ "GBA|Yu-Gi-Oh! Reshef of Destruction": [
+  "cf65d0360b41b95.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Yu-Gi-Oh%21%20-%20Reshef%20of%20Destruction%20%28USA%29.png"
+ ],
+ "GBA|Yu-Gi-Oh! The Eternal Duelist Soul": [
+  "c2812a4febd2436.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Yu-Gi-Oh%21%20-%20The%20Eternal%20Duelist%20Soul%20%28USA%29.png"
+ ],
+ "GBA|Yu-Gi-Oh! The Sacred Cards": [
+  "ae33ad8e87caa38.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Yu-Gi-Oh%21%20-%20The%20Sacred%20Cards%20%28USA%29.png"
+ ],
+ "GBA|Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006": [
+  "432003973247c25.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Yu-Gi-Oh%21%20-%20Ultimate%20Masters%20-%20World%20Championship%20Tournament%202006%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Yu-Gi-Oh! World Championship Tournament 2004": [
+  "c8b314bb4b5460e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Yu-Gi-Oh%21%20-%20World%20Championship%20Tournament%202004%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel": [
+  "1758735ee6abb76.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Yu-Gi-Oh%21%20-%20Worldwide%20Edition%20-%20Stairway%20to%20the%20Destined%20Duel%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "GBA|Zoids Legacy": [
+  "c122f0e57c9dd93.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Zoids%20-%20Legacy%20%28USA%29.png"
+ ],
+ "GBA|Zoids: Legacy": [
+  "c122f0e57c9dd93.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Zoids%20-%20Legacy%20%28USA%29.png"
+ ],
+ "PS1|Breath of Fire III": [
+  "801073f5dfce8fb.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Breath%20of%20Fire%20III%20%28USA%29.png"
+ ],
+ "PS1|Breath of Fire IV": [
+  "3abb5aaad66bcf4.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Breath%20of%20Fire%20IV%20%28USA%29.png"
+ ],
+ "PS1|Castlevania: Symphony of the Night": [
+  "5ce64017941c896.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Castlevania%20-%20Symphony%20of%20the%20Night%20%28USA%29.png"
+ ],
+ "PS1|Final Fantasy VII": [
+  "e7aa44d9ba8efdd.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Final%20Fantasy%20VII%20%28USA%29%20%28Disc%201%29.png"
+ ],
+ "PSP|Gran Turismo": [
+  "3b6dbbfa8d03a46.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Gran%20Turismo%20%28USA%29%20%28En%2CFr%2CEs%29.png"
+ ],
+ "PSP|Grand Theft Auto: Liberty City Stories": [
+  "2933487e6862d80.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28v1.05%29.png"
+ ],
+ "PSP|Jeanne d'Arc": [
+  "8f64fad281dbea8.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Jeanne%20d%27Arc%20%28USA%29.png"
+ ],
+ "PSP|Lumines: Puzzle Fusion": [
+  "c8ca3eddc7beb2b.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Lumines%20-%20Puzzle%20Fusion%20%28USA%2C%20Australia%29%20%28En%2CJa%29.png"
+ ],
+ "PSP|Metal Gear Ac!d": [
+  "10fafea7452452d.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Metal%20Gear%20Ac%21d%20%28USA%29.png"
+ ],
+ "PSP|Monster Hunter Freedom Unite": [
+  "c1ae6b71e118ab6.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Monster%20Hunter%20Freedom%20Unite%20%28USA%29%20%28Beta%29.png"
+ ],
+ "PSP|Patapon": [
+  "93e713ae45bf846.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Patapon%20%28USA%29.png"
+ ],
+ "PSP|Patapon 2": [
+  "06005e7e6fdfc75.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Patapon%202%20%28USA%29%20%28En%2CFr%2CEs%29.png"
+ ],
+ "PSP|Persona": [
+  "ab2302da53b85dc.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Persona%20%28Japan%29.png"
+ ],
+ "PSP|Persona 3 Portable": [
+  "4c115a6d3011002.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Persona%203%20Portable%20%28Japan%2C%20Asia%29.png"
+ ],
+ "PSP|WipEout Pure": [
+  "674d1b78236f4c2.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/WipEout%20Pure%20%28USA%29%20%28En%2CFr%2CEs%29%20%28v1.04%29.png"
+ ],
+ "PSP|Yu-Gi-Oh! GX Tag Force": [
+  "537312fee144942.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Yu-Gi-Oh%21%20GX%20-%20Tag%20Force%20%28USA%29.png"
+ ],
+ "PS2|Breath of Fire: Dragon Quarter": [
+  "f2a6979c61743b5.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Snaps/Breath%20of%20Fire%20-%20Dragon%20Quarter%20%28USA%29.png"
+ ],
+ "PS2|Jak and Daxter: The Precursor Legacy": [
+  "ee3f087f068e4ac.png",
+  "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Snaps/Jak%20and%20Daxter%20-%20The%20Precursor%20Legacy%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "FC|Dragon Wars": [
+  "ed81c94beb3d710.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Dragon%20Wars%20%28USA%29%20%28Proto%29.png"
+ ],
+ "FC|Final Fantasy III": [
+  "62b0b53e81d4129.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Final%20Fantasy%20III%20%28Japan%29.png"
+ ],
+ "FC|Pool of Radiance": [
+  "ec845a2152480ad.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Pool%20of%20Radiance%20%28USA%29.png"
+ ],
+ "FC|Swords and Serpents": [
+  "bd9032d6b0a9bb6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Swords%20and%20Serpents%20%28USA%29.png"
+ ],
+ "FC|The Bard's Tale": [
+  "c9bee2897bef7a1.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Bard%27s%20Tale%2C%20The%20%28USA%29.png"
+ ],
+ "FC|Wizardry: Knight of Diamonds": [
+  "b4d71ce52074225.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Wizardry%20-%20Knight%20of%20Diamonds%20%28USA%29.png"
+ ],
+ "SFC|Battletoads & Double Dragon": [
+  "c0f3272a7d1e583.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Battletoads-Double%20Dragon%20%28USA%29.png"
+ ],
+ "SFC|Final Fantasy VI": [
+  "198113343fcb01e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Final%20Fantasy%20VI%20%28USA%29%20%5BT-En%20by%20Dr.%20Meat%20v1.05%5D%20%5BRelocalized%5D%20%5Bn%5D.png"
+ ],
+ "SFC|International Superstar Soccer Deluxe": [
+  "e81fb49f4009d2e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/International%20Superstar%20Soccer%20Deluxe%20%28USA%29.png"
+ ],
+ "SFC|Mighty Morphin Power Rangers: The Movie": [
+  "efe3ecfcedeee3e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Mighty%20Morphin%20Power%20Rangers%20-%20The%20Movie%20%28USA%29.png"
+ ],
+ "SFC|Super Castlevania IV": [
+  "d84f60a7a550b85.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Castlevania%20IV%20%28USA%29.png"
+ ],
+ "SFC|Super Mario Kart": [
+  "21c65a0bd9e7b3a.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Mario%20Kart%20%28USA%29.png"
+ ],
+ "SFC|Super Mario RPG": [
+  "407d9ff9e6051bf.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Mario%20RPG%20%28Japan%29.png"
+ ],
+ "Wii|Animal Crossing: City Folk": [
+  "b8d2404dd46a601.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Snaps/Animal%20Crossing_%20City%20Folk%20%28USA%29.png"
+ ],
+ "Wii|New Super Mario Bros. Wii": [
+  "02d5f4065b372ac.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Snaps/New%20Super%20Mario%20Bros.%20Wii%20%28USA%29.png"
+ ],
+ "Wii|Resident Evil 4 Wii Edition": [
+  "6067f8c2a0a523a.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Snaps/Resident%20Evil%204%20-%20Wii%20Edition%20%28USA%29.png"
+ ],
+ "Wii|Super Mario Galaxy 2": [
+  "288925e8e0c38c4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Snaps/Super%20Mario%20Galaxy%202%20%28USA%29.png"
+ ],
+ "Wii|Super Paper Mario": [
+  "688551a42143d91.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Snaps/Super%20Paper%20Mario%20%28USA%29.png"
+ ],
+ "Wii|Super Smash Bros. Brawl": [
+  "57f17a433bdcc3b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Snaps/Super%20Smash%20Bros.%20Brawl%20%28USA%29%20%28Rev%201%29.png"
+ ],
+ "NGC|Mario Kart: Double Dash!!": [
+  "298af75155aa65a.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Mario%20Kart%20-%20Double%20Dash%21%21%20%28USA%29.png"
+ ],
+ "NGC|Pikmin": [
+  "56cd606570ca827.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Pikmin%20%28USA%29.png"
+ ],
+ "NGC|Pikmin 2": [
+  "5c62c2584239cf8.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Pikmin%202%20%28USA%29.png"
+ ],
+ "NGC|Pokémon XD: Gale of Darkness": [
+  "249d30c7e13115b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Pokemon%20XD%20-%20Gale%20of%20Darkness%20%28USA%29.png"
+ ],
+ "NGC|The Legend of Zelda: Twilight Princess": [
+  "4f60ab74a0f7b82.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Twilight%20Princess%20%28USA%2C%20Canada%29.png"
+ ],
+ "N64|Banjo-Kazooie": [
+  "dfe6bd0c5bf6099.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Banjo-Kazooie%20%28USA%29.png"
+ ],
+ "N64|Harvest Moon 64": [
+  "92ac73e7ab09deb.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Harvest%20Moon%2064%20%28USA%29.png"
+ ],
+ "GB|Pokemon Blue": [
+  "ba11fb1d997c851.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Pokemon%20-%20Blue%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png"
+ ],
+ "FC|Wizardry: Proving Grounds of the Mad Overlord": [
+  "8777de750a335d6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Wizardry%20-%20Proving%20Grounds%20of%20the%20Mad%20Overlord%20%28USA%29.png"
+ ],
+ "GB|Pokemon Red": [
+  "a76d0b381ec33e8.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Pokemon%20-%20Red%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png"
+ ],
+ "GB / GBC|Super Mario Bros. Deluxe": [
+  "a650297e1574694.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Super%20Mario%20Bros.%20Deluxe%20%28USA%2C%20Europe%29.png"
+ ],
+ "FC|Metroid": [
+  "3d32fede04af991.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Metroid%20%28USA%29%20%28Virtual%20Console%29.png"
+ ],
+ "FC|Might & Magic: Secret of the Inner Sanctum": [
+  "5d16e7b47515b5b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Might%20_%20Magic%20-%20Secret%20of%20the%20Inner%20Sanctum%20%28USA%29%5Bb2%5D.png"
+ ],
+ "GB / GBC|Dragon Warrior I & II": [
+  "3921b854e7667b6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Dragon%20Warrior%20III%20%28USA%29.png"
+ ],
+ "GB / GBC|The Legend of Zelda: Oracle of Ages": [
+  "f7522844fcafd57.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20%28Europe%29.png"
+ ],
+ "GB / GBC|The Legend of Zelda: Oracle of Seasons": [
+  "0f5adb4f9f73a36.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Seasons%20%28Europe%29.png"
+ ],
+ "GB / GBC|Dragon Warrior III": [
+  "3921b854e7667b6.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Dragon%20Warrior%20III%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 1": [
+  "c5864e60ae288cf.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 3 Blue": [
+  "85aa8e2dcb65b00.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%203%20-%20Blue%20Version%20%28USA%29.png"
+ ],
+ "GBA|Pokemon LeafGreen": [
+  "335223501894f8c.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20LeafGreen%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Pokemon FireRed": [
+  "38fe722dd900632.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pokemon%20-%20FireRed%20Version%20%28USA%2C%20Europe%29.png"
+ ],
+ "GBA|Metroid Fusion": [
+  "6aca84357157374.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Metroid%20Fusion%20%28USA%2C%20Australia%29.png"
+ ],
+ "GBA|Golden Sun": [
+  "c41012bb84ee021.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Golden%20Sun%20%28Italy%29.png"
+ ],
+ "GBA|The Legend of Zelda: A Link to the Past": [
+  "c5fee90e3abf4fc.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20_%20Four%20Swords%20%28USA%29.png"
+ ],
+ "GBA|Metroid: Zero Mission": [
+  "4ed08915f1efc6f.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Metroid%20-%20Zero%20Mission%20%28USA%29%20%28Virtual%20Console%29.png"
+ ],
+ "GBA|Mega Man Battle Network 3 Blue / Mega Man Battle Network 3 White": [
+  "85aa8e2dcb65b00.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%203%20-%20Blue%20Version%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 4 Red Sun / Mega Man Battle Network 4 Blue Moon": [
+  "1f7be291e8b8a1b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%204%20-%20Red%20Sun%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 5 Team Colonel / Mega Man Battle Network 5 Team ProtoMan": [
+  "9d9ed94a521c09e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%205%20-%20Team%20Colonel%20%28USA%29.png"
+ ],
+ "GBA|DemiKids": [
+  "265cee6a30047f1.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/DemiKids%20-%20Light%20Version%20%28USA%29.png"
+ ],
+ "GBA|Golden Sun: The Lost Age": [
+  "85a37ba93030414.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Golden%20Sun%20-%20The%20Lost%20Age%20%28USA%2C%20Europe%29%20%28Virtual%20Console%29.png"
+ ],
+ "GBA|Drill Dozer": [
+  "75cab7f99d8c154.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Drill%20Dozer%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Virtual%20Console%29.png"
+ ],
+ "GBA|Medabots": [
+  "6aa24e714a2cef0.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Medabots%20-%20Rokusho%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 3": [
+  "85aa8e2dcb65b00.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%203%20-%20Blue%20Version%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 4": [
+  "1f7be291e8b8a1b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%204%20-%20Red%20Sun%20%28USA%29.png"
+ ],
+ "GBA|Mega Man Battle Network 6": [
+  "c89f84953dbc759.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%206%20-%20Cybeast%20Gregar%20%28USA%29.png"
+ ],
+ "GBA|Kirby: Nightmare in Dream Land": [
+  "36a1af999f5cc66.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Kirby%20-%20Nightmare%20in%20Dream%20Land%20%28USA%29%20%28Virtual%20Console%29.png"
+ ],
+ "GBA|F-Zero: Maximum Velocity": [
+  "be0c7bde0295bbe.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/F-Zero%20-%20Maximum%20Velocity%20%28USA%2C%20Europe%29%20%28Virtual%20Console%29.png"
+ ],
+ "GBC|Pokemon Crystal": [
+  "0d719b37941b83f.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Pokemon%20-%20Crystal%20Version%20%28USA%29.png"
+ ],
+ "GBA|WarioWare, Inc.: Mega Microgame$!": [
+  "c56967656ba562a.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/WarioWare%2C%20Inc.%20-%20Mega%20Microgame%24%21%20%28USA%29%20%28Beta%29.png"
+ ],
+ "GBC|The Legend of Zelda: Oracle of Seasons / The Legend of Zelda: Oracle of Ages": [
+  "0f5adb4f9f73a36.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Seasons%20%28Europe%29.png"
+ ],
+ "N64|GoldenEye 007": [
+  "912e1d4d9ec8a92.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Titles/GoldenEye%20007%20%28USA%29.png"
+ ],
+ "GBC|The Legend of Zelda: Oracle of Ages": [
+  "f7522844fcafd57.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20%28Europe%29.png"
+ ],
+ "N64|Donkey Kong 64": [
+  "bd0173be83e2f50.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Donkey%20Kong%2064%20%28USA%29%20%28LodgeNet%29.png"
+ ],
+ "NGC|Super Mario Sunshine": [
+  "08fd3fb482cf756.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Super%20Mario%20Sunshine%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "NGC|Pokémon Colosseum": [
+  "c96d155d545870b.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Pokemon%20Colosseum%20%28USA%29%20%28Bonus%20Disc%29.png"
+ ],
+ "NGC|The Legend of Zelda: The Wind Waker": [
+  "cba5d0973b33fad.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20The%20Wind%20Waker%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+ ],
+ "SFC|The Legend of Zelda: A Link to the Past": [
+  "f482f4233c57467.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28USA%2C%20Europe%29%20%28Switch%20Online%29.png"
+ ],
+ "SFC|Super Metroid": [
+  "8e8ff3a458785e3.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Metroid%20%28USA%2C%20Europe%29%20%28En%2CJa%29%20%28Virtual%20Console%2C%20Classic%20Mini%2C%20Switch%20Online%29.png"
+ ],
+ "SFC|Donkey Kong Country 2": [
+  "4d77bd7c0bc0118.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Donkey%20Kong%20Country%202%20-%20Diddy%27s%20Kong%20Quest%20%28USA%29%20%28En%2CFr%29.png"
+ ],
+ "SFC|Super Mario World 2: Yoshi's Island": [
+  "6d283caf5336d35.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Mario%20World%202%20-%20Yoshi%27s%20Island%20%28USA%29%20%28Rev%201%29.png"
+ ],
+ "SFC|Super Mario World": [
+  "5deb329449de24d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Mario%20World%20%28USA%2C%20Europe%29%20%28Virtual%20Console%2C%20Classic%20Mini%2C%20Switch%20Online%29.png"
+ ],
+ "SFC|Aladdin": [
+  "bb199d6a054181e.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Aladdin%20%28USA%29%20%28Beta%29.png"
+ ],
+ "Wii|Super Mario Galaxy 1": [
+  "3bb9a62c79826c4.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Snaps/Super%20Mario%20Galaxy%20%28USA%29.png"
+ ],
+ "SFC|Donkey Kong Country 3": [
+  "be065cfe1883cd8.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Donkey%20Kong%20Country%203%20-%20Dixie%20Kong%27s%20Double%20Trouble%21%20%28Europe%29%20%28En%2CFr%2CDe%29.png"
+ ],
+ "SFC|Donkey Kong Country": [
+  "fc794b3a18b798d.png",
+  "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Donkey%20Kong%20Country%20%28USA%29%20%28Rev%201%29.png"
+ ]
+}
