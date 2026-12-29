@@ -1,6 +1,6 @@
 # DuoPlay 双屏游戏库
 
-[打开在线预览](https://senmo996.github.io/DuoPlay/) · [浏览游戏库](https://senmo996.github.io/DuoPlay/#/library) · [双屏项目](https://senmo996.github.io/DuoPlay/#/projects)
+[打开在线预览](https://duoplay.top/) · [浏览游戏库](https://duoplay.top/#/library) · [双屏项目](https://duoplay.top/#/projects)
 
 面向安卓双屏掌机的游戏适配索引。可以查找游戏，对比不同作者和平台的双屏适配，收藏常用条目，查看版本历史，前往维护者的 GitHub 或 B 站原稿。站内不分发游戏本体。
 
@@ -24,7 +24,7 @@ npm start
 
 ## 构建 GitHub Pages 预览
 
-在项目目录运行 `npm ci` 和 `npm run build:pages`。将生成的 `dist-pages/` 内容（含 `.nojekyll`）发布到 `gh-pages` 分支根目录。GitHub Pages 选择该分支的根目录作为发布源。预览使用相对路径和哈希路由，支持直接分享详情地址。
+在项目目录运行 `npm ci` 和 `npm run build:pages`。将生成的 `dist-pages/` 内容（含 `.nojekyll` 和 `CNAME`）发布到 `gh-pages` 分支根目录。GitHub Pages 选择该分支的根目录作为发布源，本站域名为 `duoplay.top`。发布自己的副本时，请在 `scripts/build-pages.mjs` 中修改或移除 CNAME 写入步骤。预览使用相对路径和哈希路由，支持直接分享详情地址。
 
 静态构建从 `data/` 的版本化资料生成游戏库和版本索引。发布历史来自 `data/release-index.json` 中公开发布的标签、日期、标题和面板版本名，详细说明链接到上游。更新快照时需重新构建并发布。预览不连接管理后台，不读取本机收藏、私有图片或采集日志。游典条目只保留公开游戏页的链接。缺少可公开使用图片的作品用中文标题卡展示。
 

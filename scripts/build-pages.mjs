@@ -21,6 +21,7 @@ await mkdir(new URL('hero/', out), { recursive: true })
 for (const path of ['duoplay.svg', 'hero/silk.webp', 'hero/botw.webp', 'hero/stardew.webp'])
   await copyFile(new URL('public/' + path, root), new URL(path, out))
 await writeFile(new URL('.nojekyll', out), '')
+await writeFile(new URL('CNAME', out), 'duoplay.top\n')
 await writeFile(new URL('catalog.json', out), json)
 await writeFile(new URL('history.json', out), JSON.stringify(history))
 console.log(
