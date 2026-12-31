@@ -4,18 +4,29 @@ import { bundledEditions, equivalents } from '../server/editions.mjs'
 import { sources, tagUrl } from '../server/github.mjs'
 import { gameHistory } from '../server/timeline.mjs'
 
-// Only the reviewed, version-controlled catalogs and release index are published.
-// No database, user edits, local art, moderation queues or browser identifiers.
+// Public thumbnails are a separate set. Never read the live server's private
+// artwork map or expose /api/youdian URLs in the static site.
+const pages = JSON.parse(readFileSync(new URL('../data/cover-pages.json', import.meta.url), 'utf8'))
+function pageCovers() {
+  const art = new Map()
+  for (const [id, edition] of Object.entries(pages)) {
+    if (!Number.isSafeInteger(edition) || edition < 1) throw new Error('Invalid cover edition for ' + id)
+    art.set(id, {
+      art: './boxart/' + edition + '.webp',
+      artSource: 'https://db.youdian.games/games/' + edition,
+    })
+  }
+  return art
+}
+
 export function buildSnapshot() {
   const editions = bundledEditions()
-  const { games, overview, sorted, ids } = createCatalog([], [], '', editions, new Map(), false)
-  // Link only to public game pages. Never copy personal artwork or signed images.
-  const pages = JSON.parse(readFileSync(new URL('../data/cover-pages.json', import.meta.url), 'utf8'))
-  const page = (id) =>
-    Number.isSafeInteger(pages[id]) ? 'https://db.youdian.games/games/' + pages[id] : undefined
+  const covers = pageCovers()
+  const { games, overview, sorted, ids } = createCatalog([], [], '', editions, covers, false)
   for (const game of sorted) {
-    game.coverPage = page(game.id)
-    for (const option of game.options) if (option.workId) option.coverPage = page(option.workId)
+    game.coverPage = covers.get(game.id)?.artSource
+    for (const option of game.options)
+      if (option.workId) option.coverPage = covers.get(option.workId)?.artSource
   }
   const videos = editions.posts
     .map((v) => ({
@@ -74,5 +85,5 @@ export function buildSnapshot() {
       return scopes
     })
   }
-  return { catalog, history: { entries, timelines } }
+  return { catalog, history: { entries, timelines }, covers }
 }

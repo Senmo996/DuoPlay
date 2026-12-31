@@ -60,15 +60,15 @@ export function Status({ fail, retry }: { fail: boolean; retry: () => void }) {
 export function Artwork({ game: g, large = false }: { game: Card; large?: boolean }) {
   const [broken, setBroken] = useState<string | null>(null)
   const [loaded, setLoaded] = useState<string | null>(null)
-  const framed = !!g.artSource && g.art && g.art !== broken
+  const framed = g.artSource && g.art !== broken ? g.art : null
   const style = framed ? 'boxart' : ''
   return (
     <div
       aria-hidden="true"
       className={'artwork ' + style + ' console-' + g.system.split(' ')[0]}
       style={
-        framed && loaded === g.art
-          ? ({ '--cover': 'url("' + g.art + '")' } as React.CSSProperties)
+        framed && loaded === framed
+          ? ({ '--cover': 'url("' + new URL(framed, document.baseURI).href + '")' } as React.CSSProperties)
           : undefined
       }
     >
